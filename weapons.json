@@ -1293,7 +1293,7 @@
   "spare": 60,
   "modes": [
    {
-    "mode": "standard",
+    "mode": "Flechette",
     "rpm": 80.0,
     "capacity": 16.0,
     "per_shot": 385,
@@ -1342,7 +1342,7 @@
     ]
    },
    {
-    "mode": "alternate",
+    "mode": "Stun",
     "rpm": 80.0,
     "capacity": 16.0,
     "per_shot": 120,
@@ -3711,7 +3711,7 @@
   "spare": 10,
   "modes": [
    {
-    "mode": "melee",
+    "mode": "without charge",
     "rpm": null,
     "capacity": 1.0,
     "per_shot": 300,
@@ -4809,7 +4809,7 @@
   "spare": 50,
   "modes": [
    {
-    "mode": "standard",
+    "mode": "APHET",
     "rpm": 190.0,
     "capacity": 10.0,
     "per_shot": 475,
@@ -4836,7 +4836,7 @@
     "damage_per_magazine": 4750.0
    },
    {
-    "mode": "alternate",
+    "mode": "Flak",
     "rpm": 190.0,
     "capacity": 10.0,
     "per_shot": 450,
@@ -4922,7 +4922,7 @@
   "spare": 5,
   "modes": [
    {
-    "mode": "standard",
+    "mode": "HEAT",
     "rpm": 600.0,
     "capacity": 1.0,
     "per_shot": 3350,
@@ -4949,7 +4949,7 @@
     "damage_per_magazine": 3350.0
    },
    {
-    "mode": "alternate",
+    "mode": "HE",
     "rpm": 600.0,
     "capacity": 1.0,
     "per_shot": 1550,
