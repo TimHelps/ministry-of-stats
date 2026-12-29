@@ -2049,17 +2049,11 @@
        }
       ]
      }
-    ]
-   },
-   {
-    "mode": "overheat blast",
-    "rpm": null,
-    "capacity": null,
-    "per_shot": 1000,
-    "per_shot_durable": 1000,
-    "parts": [
+    ],
+    "overheat": [
      {
       "part": "projectile",
+      "row": 403,
       "damage": 700,
       "durable": 700,
       "ap": 5,
@@ -2067,13 +2061,13 @@
      },
      {
       "part": "explosion",
+      "row": 406,
       "damage": 300,
       "durable": 300,
       "ap": 3,
       "demolition": 20
      }
-    ],
-    "reload_s": null
+    ]
    }
   ],
   "capacity_unit": "seconds to overheat",

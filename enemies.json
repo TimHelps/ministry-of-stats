@@ -14,7 +14,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Helmet",
@@ -27,7 +28,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.65,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -40,7 +42,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor",
@@ -53,7 +56,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.65,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -66,7 +70,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pauldrons (2)",
@@ -79,7 +84,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.65,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2)",
@@ -92,7 +98,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.55,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forearms (2)",
@@ -105,7 +112,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis and Left Leg",
@@ -118,7 +126,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Leg",
@@ -131,7 +140,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -150,7 +160,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -163,7 +174,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -176,7 +188,8 @@
     "extra": 0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -189,7 +202,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -208,7 +222,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -221,7 +236,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -234,7 +250,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -247,7 +264,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -266,7 +284,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Turret Front",
@@ -279,7 +298,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Turret Heatsink",
@@ -292,7 +312,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Hull Main",
@@ -305,7 +326,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Front",
@@ -318,7 +340,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Sides (2)",
@@ -331,7 +354,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Engine Bay",
@@ -344,7 +368,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Tracks (2)",
@@ -357,7 +382,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    }
   ]
  },
@@ -376,7 +402,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -389,7 +416,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -402,7 +430,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -415,7 +444,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -428,7 +458,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -441,7 +472,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -460,7 +492,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fuselage",
@@ -473,7 +506,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (2)",
@@ -486,7 +520,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tail",
@@ -499,7 +534,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -518,7 +554,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Launch Tubes",
@@ -531,7 +568,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Main",
@@ -544,7 +582,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Front",
@@ -557,7 +596,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Sides (2)",
@@ -570,7 +610,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Engine Bay",
@@ -583,7 +624,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Tracks (2)",
@@ -596,7 +638,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    }
   ]
  },
@@ -615,7 +658,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -628,7 +672,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chest",
@@ -641,7 +686,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -654,7 +700,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -667,7 +714,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulder (2)",
@@ -680,7 +728,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arm (2)",
@@ -693,7 +742,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg (2)",
@@ -706,7 +756,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -725,7 +776,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -738,7 +790,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -751,7 +804,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -764,7 +818,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Butt Armor",
@@ -777,7 +832,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Sac",
@@ -790,7 +846,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Sac",
@@ -803,7 +860,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Underside",
@@ -816,7 +874,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -829,7 +888,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (12)",
@@ -842,7 +902,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Left Leg Flesh",
@@ -855,7 +916,8 @@
     "extra": 1500.0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Leg Flesh (3)",
@@ -868,7 +930,8 @@
     "extra": 2000.0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -887,7 +950,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -900,7 +964,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -913,7 +978,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Arm",
@@ -926,7 +992,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Arm",
@@ -939,7 +1006,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg (2)",
@@ -952,7 +1020,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -971,7 +1040,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -984,7 +1054,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -997,7 +1068,8 @@
     "extra": 0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -1010,7 +1082,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1029,7 +1102,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1042,7 +1116,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -1055,7 +1130,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -1068,7 +1144,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Underside",
@@ -1081,7 +1158,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Armor Plates",
@@ -1094,7 +1172,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -1107,7 +1186,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spore Flesh (6)",
@@ -1120,7 +1200,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -1133,7 +1214,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Leg Armor (2)",
@@ -1146,7 +1228,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Leg Armor (2)",
@@ -1159,7 +1242,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Flesh (4)",
@@ -1172,7 +1256,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -1183,7 +1268,7 @@
    {
     "name": "Main",
     "health": 750.0,
-    "av": 2,
+    "av": 3,
     "durable": 0.5,
     "toMain": 0.0,
     "capped": false,
@@ -1191,12 +1276,13 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
     "health": 300.0,
-    "av": 2,
+    "av": 3,
     "durable": 0.0,
     "toMain": 1.0,
     "capped": true,
@@ -1204,7 +1290,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth",
@@ -1217,12 +1304,13 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spinal Plates",
     "health": 500.0,
-    "av": 2,
+    "av": 3,
     "durable": 0.8,
     "toMain": 0.2,
     "capped": true,
@@ -1230,7 +1318,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -1243,12 +1332,13 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Legs (2)",
     "health": 200.0,
-    "av": 2,
+    "av": 3,
     "durable": 0.0,
     "toMain": 0.5,
     "capped": false,
@@ -1256,7 +1346,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Legs (2)",
@@ -1269,7 +1360,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1288,7 +1380,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1301,7 +1394,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs (6)",
@@ -1314,7 +1408,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1333,7 +1428,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1346,7 +1442,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -1359,7 +1456,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs(4)",
@@ -1372,7 +1470,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1391,7 +1490,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1404,7 +1504,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -1417,7 +1518,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -1430,7 +1532,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Underside",
@@ -1443,7 +1546,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Armor Plates",
@@ -1456,7 +1560,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -1469,7 +1574,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -1482,7 +1588,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Leg Armor (2)",
@@ -1495,7 +1602,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Leg Armor (2)",
@@ -1508,7 +1616,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Flesh (4)",
@@ -1521,7 +1630,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -1540,7 +1650,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1553,7 +1664,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -1566,7 +1678,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -1579,7 +1692,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Underside",
@@ -1592,7 +1706,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Armor Plates",
@@ -1605,7 +1720,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -1618,7 +1734,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -1631,7 +1748,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Leg Armor (2)",
@@ -1644,7 +1762,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Leg Armor (2)",
@@ -1657,7 +1776,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Flesh (4)",
@@ -1670,7 +1790,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -1689,7 +1810,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1702,7 +1824,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -1715,7 +1838,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -1728,7 +1852,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -1741,7 +1866,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1760,7 +1886,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1773,7 +1900,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -1786,7 +1914,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -1799,7 +1928,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -1812,7 +1942,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -1825,7 +1956,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -1838,7 +1970,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -1851,7 +1984,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -1864,7 +1998,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -1883,7 +2018,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -1896,7 +2032,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Backpack",
@@ -1909,7 +2046,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chest Armor",
@@ -1922,7 +2060,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crotch Armor",
@@ -1935,7 +2074,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limb Armor",
@@ -1948,7 +2088,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -1961,7 +2102,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Arm",
@@ -1974,7 +2116,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Arm",
@@ -1987,7 +2130,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -2000,7 +2144,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2019,7 +2164,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Helmet",
@@ -2032,7 +2178,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.3,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -2045,7 +2192,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -2058,7 +2206,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -2071,7 +2220,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.2,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -2084,7 +2234,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -2097,7 +2248,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.7,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2116,7 +2268,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -2129,7 +2282,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spine",
@@ -2142,7 +2296,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -2155,7 +2310,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders(2)",
@@ -2168,7 +2324,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forelegs(2)",
@@ -2181,7 +2338,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hips(2)",
@@ -2194,7 +2352,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hind Legs(2)",
@@ -2207,7 +2366,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tail",
@@ -2220,7 +2380,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2239,7 +2400,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -2252,7 +2414,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -2265,7 +2428,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -2278,7 +2442,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -2291,7 +2456,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -2304,7 +2470,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -2317,7 +2484,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -2330,7 +2498,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2349,7 +2518,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -2362,7 +2532,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Carapace (2)",
@@ -2375,7 +2546,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -2388,7 +2560,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (4)",
@@ -2401,7 +2574,8 @@
     "extra": 2500.0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Thorax Sac",
@@ -2414,7 +2588,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Abdomen Sac",
@@ -2427,7 +2602,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Thorax Innards",
@@ -2440,7 +2616,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Abdomen Innards",
@@ -2453,7 +2630,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Abdomen Armor",
@@ -2466,7 +2644,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (12)",
@@ -2479,7 +2658,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2498,7 +2678,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fuselage",
@@ -2511,7 +2692,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Thruster (4)",
@@ -2524,7 +2706,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2543,7 +2726,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -2556,7 +2740,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -2569,7 +2754,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chest Armor",
@@ -2582,7 +2768,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crotch Armor",
@@ -2595,7 +2782,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limb Armor",
@@ -2608,7 +2796,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -2621,7 +2810,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Arm",
@@ -2634,7 +2824,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Arm",
@@ -2647,7 +2838,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -2660,7 +2852,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -2679,7 +2872,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stratagem Scrambler",
@@ -2692,7 +2886,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cannon Turret",
@@ -2705,7 +2900,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fusion Gatling Guns (2)",
@@ -2718,7 +2914,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head Armor",
@@ -2731,7 +2928,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head Body",
@@ -2744,7 +2942,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Neck Armor",
@@ -2757,7 +2956,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Neck",
@@ -2770,7 +2970,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Top Armor",
@@ -2783,7 +2984,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Engine Weakspot",
@@ -2796,7 +2998,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Armor",
@@ -2809,7 +3012,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Side Armor (2)",
@@ -2822,7 +3026,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Engine Armor",
@@ -2835,7 +3040,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Engine Weakspot",
@@ -2848,7 +3054,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Armor",
@@ -2861,7 +3068,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (8)",
@@ -2874,7 +3082,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Knee Armor (4)",
@@ -2887,7 +3096,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Assembly (4)",
@@ -2900,7 +3110,8 @@
     "extra": 2000.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Belly Panels (2)",
@@ -2913,7 +3124,8 @@
     "extra": 1200.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head Body (Broken Head Armor)",
@@ -2926,7 +3138,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Neck #2",
@@ -2939,7 +3152,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Circuits Front (Broken Front Armor)",
@@ -2952,7 +3166,8 @@
     "extra": 1200.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Side Circuits (2) (Broken Side Armor)",
@@ -2965,7 +3180,8 @@
     "extra": 1200.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Rear Circuits (Broken Rear Armor)",
@@ -2978,7 +3194,8 @@
     "extra": 1200.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Leg Assembly (4) (Broken Leg Armor)",
@@ -2991,7 +3208,8 @@
     "extra": 2000.0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -3010,7 +3228,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hull",
@@ -3023,7 +3242,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -3042,7 +3262,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head Chunks (6)",
@@ -3055,7 +3276,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach Chunks (2)",
@@ -3068,7 +3290,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (4)",
@@ -3081,7 +3304,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -3094,7 +3318,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -3113,7 +3338,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield Generator",
@@ -3126,7 +3352,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chassis",
@@ -3139,7 +3366,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Carapace (2)",
@@ -3152,7 +3380,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Weakspot",
@@ -3165,7 +3394,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -3178,7 +3408,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pilot",
@@ -3191,7 +3422,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cockpit",
@@ -3204,7 +3436,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cockpit Weakspot",
@@ -3217,7 +3450,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulder Armor (2)",
@@ -3230,7 +3464,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arm Armor (2)",
@@ -3243,7 +3478,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -3256,7 +3492,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Guns (2)",
@@ -3269,7 +3506,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Gun Weakspots (2)",
@@ -3282,7 +3520,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (6)",
@@ -3295,7 +3534,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hips (3)",
@@ -3308,7 +3548,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (3)",
@@ -3321,7 +3562,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Internals (2)",
@@ -3334,7 +3576,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Arms (Broken Armor) (2)",
@@ -3347,7 +3590,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Legs (Broken Armor) (3)",
@@ -3360,7 +3604,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -3379,7 +3624,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fuselage",
@@ -3392,7 +3638,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Thrusters (2)",
@@ -3405,7 +3652,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Thrusters (2)",
@@ -3418,7 +3666,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -3437,7 +3686,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Eye",
@@ -3450,7 +3700,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield Generators (3)",
@@ -3463,7 +3714,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chassis",
@@ -3476,7 +3728,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Carapace (2)",
@@ -3489,7 +3742,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Carapace Weakspots (2)",
@@ -3502,7 +3756,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Hip Joint",
@@ -3515,7 +3770,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right & Middle Hip Joints (2)",
@@ -3528,7 +3784,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Upper Thigh Armor",
@@ -3541,7 +3798,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right & Middle Upper Thigh Armor (2)",
@@ -3554,7 +3812,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Thigh Armor (3)",
@@ -3567,7 +3826,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shin armor (3)",
@@ -3580,7 +3840,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Foot Armor",
@@ -3593,7 +3854,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right & Middle Foot Armor (2)",
@@ -3606,7 +3868,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Exposed Leg Internals",
@@ -3619,7 +3882,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -3632,7 +3896,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Damaged Chassis",
@@ -3645,7 +3910,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Internals (2)",
@@ -3658,7 +3924,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Right & Left Upper Leg Internals (3)",
@@ -3671,7 +3938,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Middle Upper Leg Internals",
@@ -3684,7 +3952,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Lower Leg Internals (3)",
@@ -3697,7 +3966,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -3716,7 +3986,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -3729,7 +4000,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -3742,7 +4014,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -3755,7 +4028,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -3768,7 +4042,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -3781,7 +4056,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -3794,7 +4070,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -3807,7 +4084,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Backpack",
@@ -3820,7 +4098,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -3833,7 +4112,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -3852,7 +4132,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -3865,7 +4146,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -3878,7 +4160,8 @@
     "extra": 0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Frontal Tarsal Plate Armor (2)",
@@ -3891,7 +4174,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Legs (2)",
@@ -3904,7 +4188,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Legs (2)",
@@ -3917,7 +4202,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -3936,7 +4222,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crown",
@@ -3949,7 +4236,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jaws",
@@ -3962,7 +4250,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mandibles (2)",
@@ -3975,7 +4264,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth",
@@ -3988,7 +4278,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Dorsal Plate Armor (6)",
@@ -4001,7 +4292,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Sterna Plate Armor (6)",
@@ -4014,7 +4306,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Sterna Plate Armor",
@@ -4027,7 +4320,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh (6)",
@@ -4040,7 +4334,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Fins (14)",
@@ -4053,7 +4348,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Main #2",
@@ -4066,7 +4362,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crown #2",
@@ -4079,7 +4376,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jaws #2",
@@ -4092,7 +4390,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mandibles (2) #2",
@@ -4105,7 +4404,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth #2",
@@ -4118,7 +4418,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Dorsal Plate Armor (6) #2",
@@ -4131,7 +4432,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Sterna Plate Armor (6) #2",
@@ -4144,7 +4446,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Sterna Plate Armor #2",
@@ -4157,7 +4460,8 @@
     "extra": 35000.0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh (6) #2",
@@ -4170,7 +4474,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Fins (14) #2",
@@ -4183,7 +4488,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4202,7 +4508,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4215,7 +4522,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4228,7 +4536,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4241,7 +4550,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Heatsink",
@@ -4254,7 +4564,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4273,7 +4584,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4286,7 +4598,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4299,7 +4612,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4312,7 +4626,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Heatsink",
@@ -4325,7 +4640,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4344,7 +4660,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4357,7 +4674,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4370,7 +4688,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4383,7 +4702,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Heatsink",
@@ -4396,7 +4716,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4415,7 +4736,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4428,7 +4750,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4441,7 +4764,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4454,7 +4778,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Heatsink",
@@ -4467,7 +4792,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4477,7 +4803,7 @@
   "parts": [
    {
     "name": "Main",
-    "health": 130.0,
+    "health": 160.0,
     "av": 0,
     "durable": 0.0,
     "toMain": 0.0,
@@ -4486,7 +4812,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4499,11 +4826,12 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
-    "health": 45.0,
+    "health": 60.0,
     "av": 0,
     "durable": 0.0,
     "toMain": 0.4,
@@ -4512,11 +4840,12 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
-    "health": 45.0,
+    "health": 60.0,
     "av": 0,
     "durable": 0.0,
     "toMain": 0.5,
@@ -4525,7 +4854,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (2)",
@@ -4538,7 +4868,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4557,7 +4888,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Port",
@@ -4570,7 +4902,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -4583,7 +4916,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4602,7 +4936,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4615,7 +4950,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tentacle Armor (3)",
@@ -4628,7 +4964,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tentacle Flesh (3)",
@@ -4641,7 +4978,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crest Armor",
@@ -4654,7 +4992,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -4667,7 +5006,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -4680,7 +5020,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Underside",
@@ -4693,7 +5034,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Armor Plates",
@@ -4706,7 +5048,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -4719,7 +5062,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (4)",
@@ -4732,7 +5076,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Flesh (4)",
@@ -4745,7 +5090,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -4764,7 +5110,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4777,7 +5124,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -4790,7 +5138,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -4803,7 +5152,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4816,7 +5166,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -4829,7 +5180,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -4842,7 +5194,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4855,7 +5208,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -4868,7 +5222,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4887,7 +5242,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4900,7 +5256,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -4913,7 +5270,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4926,7 +5284,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -4939,7 +5298,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -4958,7 +5318,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -4971,7 +5332,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -4984,7 +5346,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -4997,7 +5360,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5010,7 +5374,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5023,7 +5388,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5042,7 +5408,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5055,7 +5422,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -5068,7 +5436,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -5081,7 +5450,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5094,7 +5464,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -5107,7 +5478,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -5120,7 +5492,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5133,7 +5506,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5146,7 +5520,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5165,7 +5540,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5178,7 +5554,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5191,7 +5568,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5204,7 +5582,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5217,7 +5596,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5236,7 +5616,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5249,7 +5630,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5262,7 +5644,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5275,7 +5658,8 @@
     "extra": 500.0,
     "fatal": "both",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5288,7 +5672,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5307,7 +5692,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5320,7 +5706,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -5333,7 +5720,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5346,7 +5734,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5359,7 +5748,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5372,7 +5762,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5391,7 +5782,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5404,7 +5796,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -5417,7 +5810,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5430,7 +5824,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5443,7 +5838,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Jetpack",
@@ -5456,7 +5852,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5475,7 +5872,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Turrets (4)",
@@ -5488,7 +5886,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Vertebra",
@@ -5501,7 +5900,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Fins (2)",
@@ -5514,7 +5914,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Warp Disc",
@@ -5527,7 +5928,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forward-Middle Vertebra",
@@ -5540,7 +5942,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forward-Middle Fins (2)",
@@ -5553,7 +5956,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rearward-Middle Vertebra",
@@ -5566,7 +5970,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rearward-Middle Fins (2)",
@@ -5579,7 +5984,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Vertebra",
@@ -5592,7 +5998,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Fins (2)",
@@ -5605,7 +6012,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tail",
@@ -5618,7 +6026,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Internals",
@@ -5631,7 +6040,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Damaged Rearward- Middle Vertebra",
@@ -5644,7 +6054,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.35,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5663,7 +6074,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Backpack",
@@ -5676,7 +6088,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5689,7 +6102,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -5702,7 +6116,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5715,7 +6130,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5728,7 +6144,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5747,7 +6164,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5760,7 +6178,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -5773,7 +6192,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -5786,7 +6206,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -5799,7 +6220,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5818,7 +6240,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5831,7 +6254,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs (6)",
@@ -5844,7 +6268,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5863,7 +6288,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5876,7 +6302,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth",
@@ -5889,7 +6316,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spinal Plates",
@@ -5902,7 +6330,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -5915,7 +6344,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Legs (2)",
@@ -5928,7 +6358,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Legs (2)",
@@ -5941,7 +6372,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -5960,7 +6392,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -5973,7 +6406,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth",
@@ -5986,7 +6420,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spinal Plates",
@@ -5999,7 +6434,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -6012,7 +6448,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Legs (2)",
@@ -6025,7 +6462,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Legs (2)",
@@ -6038,7 +6476,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6057,7 +6496,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Body",
@@ -6070,7 +6510,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Eye",
@@ -6083,7 +6524,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Vertical Fins (2)",
@@ -6096,7 +6538,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lateral Fins (2)",
@@ -6109,7 +6552,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6128,7 +6572,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6141,7 +6586,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chest Armor",
@@ -6154,7 +6600,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crotch Armor",
@@ -6167,7 +6614,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limb Armor (8)",
@@ -6180,7 +6628,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -6193,7 +6642,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Arm",
@@ -6206,7 +6656,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Arm",
@@ -6219,7 +6670,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -6232,7 +6684,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -6245,7 +6698,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6264,7 +6718,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6277,7 +6732,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs (6)",
@@ -6290,7 +6746,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6309,7 +6766,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6322,7 +6780,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -6335,7 +6794,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -6348,7 +6808,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (2)",
@@ -6361,7 +6822,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6380,7 +6842,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6393,7 +6856,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Body Armor",
@@ -6406,7 +6870,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Underbelly",
@@ -6419,7 +6884,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -6432,7 +6898,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Legs (2)",
@@ -6445,7 +6912,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Legs (2)",
@@ -6458,7 +6926,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings",
@@ -6471,7 +6940,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6490,7 +6960,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6503,7 +6974,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -6516,7 +6988,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -6529,7 +7002,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -6542,7 +7016,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fuel Tanks",
@@ -6555,7 +7030,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6574,7 +7050,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6587,7 +7064,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Circuits",
@@ -6600,7 +7078,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pauldron",
@@ -6613,7 +7092,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.65,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2)",
@@ -6626,7 +7106,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.55,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forearms (2)",
@@ -6639,7 +7120,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis and Left Leg",
@@ -6652,7 +7134,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Leg",
@@ -6665,7 +7148,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6684,7 +7168,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Faceplate",
@@ -6697,7 +7182,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "HMG",
@@ -6710,7 +7196,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rocket Rails (2)",
@@ -6723,7 +7210,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.8,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rockets (4)",
@@ -6736,7 +7224,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Turret System",
@@ -6749,7 +7238,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Waist",
@@ -6762,7 +7252,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -6775,7 +7266,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6794,7 +7286,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6807,7 +7300,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -6820,7 +7314,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -6833,7 +7328,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -6846,7 +7342,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stomach",
@@ -6859,7 +7356,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pelvis",
@@ -6872,7 +7370,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -6885,7 +7384,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rockets",
@@ -6898,7 +7398,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rocket Pods",
@@ -6911,7 +7412,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -6930,7 +7432,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -6943,7 +7446,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -6956,7 +7460,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Left Arm",
@@ -6969,7 +7474,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Right Arm",
@@ -6982,7 +7488,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -6995,7 +7502,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7014,7 +7522,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7027,7 +7536,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -7040,7 +7550,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -7053,7 +7564,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Rear Armor Plates",
@@ -7066,7 +7578,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -7079,7 +7592,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Underside",
@@ -7092,7 +7606,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -7105,7 +7620,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Frontal Tarsal Plate Armor (2)",
@@ -7118,7 +7634,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Leg Armor (2)",
@@ -7131,7 +7648,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Leg Armor (2)",
@@ -7144,7 +7662,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Flesh (4)",
@@ -7157,7 +7676,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.25,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -7176,7 +7696,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7189,7 +7710,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Mouth",
@@ -7202,7 +7724,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Spinal Plates",
@@ -7215,7 +7738,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Butt",
@@ -7228,7 +7752,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Legs (2)",
@@ -7241,7 +7766,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Legs (2)",
@@ -7254,7 +7780,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7273,7 +7800,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7286,7 +7814,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -7299,7 +7828,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -7312,7 +7842,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7331,7 +7862,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7344,7 +7876,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs (6)",
@@ -7357,7 +7890,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7376,7 +7910,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pilot",
@@ -7389,7 +7924,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Plate",
@@ -7402,7 +7938,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "HMG",
@@ -7415,7 +7952,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Turret System",
@@ -7428,7 +7966,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Waist",
@@ -7441,7 +7980,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -7454,7 +7994,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Main #2",
@@ -7467,7 +8008,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7480,7 +8022,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -7493,7 +8036,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -7506,7 +8050,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2) #2",
@@ -7519,7 +8064,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7538,7 +8084,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Turret Front and Sides",
@@ -7551,7 +8098,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Turret Heatsink",
@@ -7564,7 +8112,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Turret Main"
+    "body": "Turret Main",
+    "hidden": false
    },
    {
     "name": "Hull Main",
@@ -7577,7 +8126,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Front",
@@ -7590,7 +8140,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Hull Side (2)",
@@ -7603,7 +8154,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.35,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Engine Bay",
@@ -7616,7 +8168,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    },
    {
     "name": "Tracks (2)",
@@ -7629,7 +8182,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Hull Main"
+    "body": "Hull Main",
+    "hidden": false
    }
   ]
  },
@@ -7648,7 +8202,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7661,7 +8216,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs",
@@ -7674,7 +8230,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (2)",
@@ -7687,7 +8244,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7706,7 +8264,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7719,7 +8278,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Armor (2)",
@@ -7732,7 +8292,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Inner Flesh",
@@ -7745,7 +8306,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Butt Armor",
@@ -7758,7 +8320,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Sac",
@@ -7771,7 +8334,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Sac",
@@ -7784,7 +8348,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Underside",
@@ -7797,7 +8362,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -7810,7 +8376,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Leg Armor (12)",
@@ -7823,7 +8390,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Front Left Leg Flesh",
@@ -7836,7 +8404,8 @@
     "extra": 1500.0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Leg Flesh (3)",
@@ -7849,7 +8418,8 @@
     "extra": 2000.0,
     "fatal": "yes",
     "exdr": 0.5,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    }
   ]
  },
@@ -7868,7 +8438,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7881,7 +8452,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -7894,7 +8466,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -7907,7 +8480,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings (2)",
@@ -7920,7 +8494,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7939,7 +8514,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7952,7 +8528,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Limbs (6)",
@@ -7965,7 +8542,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -7984,7 +8562,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -7997,7 +8576,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -8010,7 +8590,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -8023,7 +8604,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8042,7 +8624,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -8055,7 +8638,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Body Armor",
@@ -8068,7 +8652,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Underbelly",
@@ -8081,7 +8666,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -8094,7 +8680,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
@@ -8107,7 +8694,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Wings",
@@ -8120,7 +8708,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8139,7 +8728,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Gun Ports",
@@ -8152,7 +8742,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8171,7 +8762,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -8184,7 +8776,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -8197,7 +8790,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (2)",
@@ -8210,7 +8804,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -8223,7 +8818,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8242,7 +8838,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -8255,7 +8852,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Chassis",
@@ -8268,7 +8866,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Carapace (2)",
@@ -8281,7 +8880,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Internals (2)",
@@ -8294,7 +8894,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": true
    },
    {
     "name": "Shield",
@@ -8307,7 +8908,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Pilot",
@@ -8320,7 +8922,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cockpit",
@@ -8333,7 +8936,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cockpit Weakspot",
@@ -8346,7 +8950,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shoulders (2)",
@@ -8359,7 +8964,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2)",
@@ -8372,7 +8978,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Arms (2)",
@@ -8385,7 +8992,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arm Weakspots (2)",
@@ -8398,7 +9006,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hips (2)",
@@ -8411,7 +9020,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Hip",
@@ -8424,7 +9034,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Legs (2)",
@@ -8437,7 +9048,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Legs (2)",
@@ -8450,7 +9062,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Leg",
@@ -8463,7 +9076,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8482,7 +9096,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -8495,7 +9110,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2)",
@@ -8508,7 +9124,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forearms (2)",
@@ -8521,7 +9138,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs",
@@ -8534,7 +9152,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Main #2",
@@ -8547,7 +9166,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head #2",
@@ -8560,7 +9180,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2) #2",
@@ -8573,7 +9194,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forearms (2) #2",
@@ -8586,7 +9208,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs #2",
@@ -8599,7 +9222,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Main #3",
@@ -8612,7 +9236,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head #3",
@@ -8625,7 +9250,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Arms (2) #3",
@@ -8638,7 +9264,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Forearms (2) #3",
@@ -8651,7 +9278,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs #3",
@@ -8664,7 +9292,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8683,7 +9312,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Sarcophagus",
@@ -8696,7 +9326,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -8709,7 +9340,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Cannons (2)",
@@ -8722,7 +9354,8 @@
     "extra": 0,
     "fatal": "both",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Missile Launchers (2)",
@@ -8735,7 +9368,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Miniguns (2)",
@@ -8748,7 +9382,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Speakers (2)",
@@ -8761,7 +9396,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fog Lights (2)",
@@ -8774,7 +9410,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso Flaps (2)",
@@ -8787,7 +9424,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Vents (6)",
@@ -8800,7 +9438,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Undercarriage",
@@ -8813,7 +9452,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Trackpod Latches (4)",
@@ -8826,7 +9466,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Tracks (4)",
@@ -8839,7 +9480,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8858,7 +9500,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Torso",
@@ -8871,7 +9514,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Eyes (2)",
@@ -8884,7 +9528,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Fusion Cannons (2)",
@@ -8897,7 +9542,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.6,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Grenade Launchers (2)",
@@ -8910,7 +9556,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Crotch",
@@ -8923,7 +9570,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Heatsink",
@@ -8936,7 +9584,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Hip Joints (2)",
@@ -8949,7 +9598,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -8962,7 +9612,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.4,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Greaves (2)",
@@ -8975,7 +9626,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -8994,7 +9646,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Beamer",
@@ -9007,7 +9660,8 @@
     "extra": 1500.0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Frontal Fuselage (2)",
@@ -9020,7 +9674,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Rear Fuselage (2)",
@@ -9033,7 +9688,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Engine",
@@ -9046,7 +9702,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Stern (2)",
@@ -9059,7 +9716,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Bow",
@@ -9072,7 +9730,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Shield",
@@ -9085,7 +9744,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -9095,7 +9755,7 @@
   "parts": [
    {
     "name": "Main",
-    "health": 250.0,
+    "health": 325.0,
     "av": 1,
     "durable": 0.2,
     "toMain": 0.0,
@@ -9104,11 +9764,12 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
-    "health": 110.0,
+    "health": 150.0,
     "av": 1,
     "durable": 0.2,
     "toMain": 1.0,
@@ -9117,11 +9778,12 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
-    "health": 75.0,
+    "health": 100.0,
     "av": 1,
     "durable": 0.0,
     "toMain": 0.4,
@@ -9130,11 +9792,12 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (4)",
-    "health": 75.0,
+    "health": 100.0,
     "av": 1,
     "durable": 0.0,
     "toMain": 0.4,
@@ -9143,7 +9806,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -9162,7 +9826,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Body",
@@ -9175,7 +9840,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Eye",
@@ -9188,7 +9854,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Upper Fin",
@@ -9201,7 +9868,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Lower Fin",
@@ -9214,7 +9882,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Side Fins (2)",
@@ -9227,7 +9896,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  },
@@ -9246,7 +9916,8 @@
     "extra": 0,
     "fatal": "yes",
     "exdr": 0.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Head",
@@ -9259,7 +9930,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Arms (4)",
@@ -9272,7 +9944,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Claws (2)",
@@ -9285,7 +9958,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    },
    {
     "name": "Legs (2)",
@@ -9298,7 +9972,8 @@
     "extra": 0,
     "fatal": "no",
     "exdr": 1.0,
-    "body": "Main"
+    "body": "Main",
+    "hidden": false
    }
   ]
  }

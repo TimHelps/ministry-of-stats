@@ -112,15 +112,19 @@ const BP_COLS = [
   ["shots", "Shots", r => r.m.shots, "Shots until the part is destroyed, or the enemy dies if sooner"],
   ["secs", "Seconds", r => r.m.secs, "Time from pulling the trigger to the last hit, with any charging and reloads"],
 ];
+// With the part left to each weapon, a column says which one, and every row is a kill.
+const FASTEST = "*";
+const BEST_COLS = [...BP_COLS.slice(0, 3), ["part", "Part", r => r.m.part, "The part that kills soonest with this weapon"],
+  ...BP_COLS.slice(3).filter(c => c[0] !== "fatal")];
 let enemies = [];
 const reloadOf = (w, m) => m && "reload_s" in m ? m.reload_s : w.reload_s; // underbarrels reload on their own
 const spareOf = (w, m) => m && "spare" in m ? m.spare : w.spare; // underbarrels carry their own
-const TEXT = new Set(["name", "cat", "type"]); // "fatal" is text too, but sits among the figures
+const TEXT = new Set(["name", "cat", "type", "part"]); // "fatal" is text too, but sits among the figures
 const ARMOR = ["Unarmored", "Very light", "Light", "Medium", "Heavy", "Tank I", "Tank II", "Tank III", "Tank IV", "Tank V", "Tank VI"];
 const $ = id => document.getElementById(id);
 const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", durable: "", demo: "", bp: "", sort: "sus", dir: "desc", tab: "", fac: "", enemy: "", part: "" }, Object.fromEntries(new URLSearchParams(location.search)));
 const breaking = state.tab === "breakpoints";
-const columns = breaking ? BP_COLS : COLS;
+let columns = breaking ? BP_COLS : COLS;
 if (breaking && !new URLSearchParams(location.search).has("sort")) [state.sort, state.dir] = ["secs", "asc"];
 if (!columns.some(c => c[0] === state.sort)) [state.sort, state.dir] = breaking ? ["secs", "asc"] : ["sus", "desc"];
 let rows = [];
@@ -136,7 +140,10 @@ const fmt = v => v == null ? "–" : v === Infinity ? "∞" : v.toLocaleString("
 const plain = s => s.toLowerCase().replace(/[^a-z0-9]/g, ""); // so "wasp" finds "W.A.S.P."
 
 // Parts that do some damage through the chosen armor: all of them when none is chosen.
-const landing = r => (r.m.parts || []).filter(p => through(p.ap, state.armor));
+const isBeam = (w, m) => w.capacity_unit === "seconds to overheat" && m.rpm === 60;
+// A row's parts, with those of the blast a beam sets off when it overheats.
+const allParts = m => [...(m.parts || []), ...(m.overheat || []).map(p => ({ ...p, part: `overheat ${p.part}` }))];
+const landing = r => allParts(r.m).filter(p => through(p.ap, state.armor));
 // Share of a part's damage that gets through the chosen armor.
 const through = (ap, armor) => armor === "" || ap > +armor ? 1 : ap === +armor ? 0.65 : 0;
 const total = (parts, key, armor) => parts.some(p => p[key] == null) ? null
@@ -149,7 +156,7 @@ const blend = (parts, share) => parts.map(p => ({ ...p, damage: share ? p.durabl
 // The mode's figures against the chosen target, or null if it cannot hurt its armor.
 function against(w, m, armor, durable) {
   const parts = blend(m.parts, durable), dmg = total(parts, "damage", armor);
-  if (armor !== "" && !dmg) return null;
+  if (armor !== "" && !dmg && !total(m.overheat || [], "damage", armor)) return null;
   const share = m.per_shot ? dmg / m.per_shot : 0; // share of the plain per-shot damage
   const out = { ...m, parts, per_shot: round1(dmg ?? NaN), dps: round1(dmg == null ? NaN : m.dps * share) };
   if (m.sustained_dps != null) {
@@ -180,7 +187,7 @@ function against_part(w, m, part, body) {
   };
   const { direct, blast, redirected, toPart } = effect(m.parts);
   // A beam that overheats sets off a blast, once for each full heat sink.
-  const overheat = w.modes.find(x => x.mode === "overheat blast"), extraParts = overheat && m.mode === "beam" ? overheat.parts : [];
+  const extraParts = m.overheat || [];
   const extra = effect(extraParts);
   if (!toPart && !redirected && !extra.toPart && !extra.redirected) return null;
   const share = isBody ? 1 : part.toMain ?? 0, cap = part.capped && part.health != null ? part.health + part.constitution : Infinity;
@@ -200,23 +207,32 @@ function against_part(w, m, part, body) {
   const endless = w.endless || !m.capacity, reloads = endless ? 0 : Math.ceil(shots / m.capacity - 1e-9) - 1, reload = reloadOf(w, m);
   const spare = spareOf(w, m), rounds = (w.spare_unit === "rounds" || m.spare_unit === "rounds");
   const carried = w.reload_note || typeof spare !== "number" ? Infinity : !m.capacity ? spare : rounds ? m.capacity + spare : m.capacity * (1 + spare);
-  let short = shots > carried;
+  const short = shots > carried;
   // Only the gaps between shots count, so one shot takes no time unless it has to charge. A beam's "shot" is a
   // second of firing, so each of those counts.
-  const beam = w.capacity_unit === "seconds to overheat" && m.rpm === 60, gaps = beam ? shots : shots - 1;
+  const beam = isBeam(w, m), gaps = beam ? shots : shots - 1;
   let secs = short || (gaps > 0 && !m.rpm) || (reloads > 0 && reload == null) ? null
     : (m.charge_s || 0) + (gaps > 0 ? gaps * 60 / m.rpm : 0) + Math.max(0, reloads) * (reload || 0);
-  if (m === overheat || m.mode === "overheat blast") { // each blast takes a full heat sink of beam first
-    const heat = w.modes.find(x => x.mode === "beam").capacity;
-    short = typeof w.spare === "number" && shots > 1 + w.spare;
-    secs = short ? null : shots * heat + (shots - 1) * w.reload_s;
-  }
   if (secs != null) secs = Math.round(secs * 100) / 100;
   const used = shots >= m.capacity ? extraParts : [];
-  const lands = [...m.parts, ...used].filter(p => !explodes(p) ? through(p.ap, String(part.av))
+  const lands = [...m.parts, ...used.map(p => ({ ...p, part: `overheat ${p.part}` }))].filter(p => !explodes(p) ? through(p.ap, String(part.av))
     : (part.exdr < 1 && through(p.ap, String(part.av))) || (!isBody && part.exdr === 1 && through(p.ap, String(body.av))));
   const onOverheat = used.length ? extra.toPart || extra.redirected : 0;
-  return { ...m, parts: lands, per_shot: round1(toPart), shots, secs, kills, short, direct, blast, redirected, onOverheat };
+  return { ...m, parts: lands, overheat: null, per_shot: round1(toPart), shots, secs, kills, short, direct, blast, redirected, onOverheat };
+}
+
+// The part that kills soonest: by time, then shots, then the body as the easiest to hit. Parts under armor are left out.
+function fastest(w, m, enemy) {
+  const rank = x => [x.short ? 1 : 0, x.secs ?? Infinity, x.shots, x.isBody ? 0 : 1];
+  let best = null;
+  for (const part of enemy.parts.filter(p => !p.hidden)) {
+    const body = enemy.parts.find(p => p.name === part.body), x = against_part(w, m, part, body);
+    if (!x || !x.kills) continue;
+    const found = { ...x, part: part.name, isBody: part === body };
+    const a = rank(found), b = best && rank(best), i = best ? a.findIndex((v, k) => v !== b[k]) : 0;
+    if (!best || (i >= 0 && a[i] < b[i])) best = found;
+  }
+  return best;
 }
 
 // Why a figure in this column is doubtful, if it is.
@@ -240,14 +256,16 @@ function breakdown(r, key) {
   }
   const got = parts.map(p => ({ name: p.part, n: p.count || 1, v: (p.damage || 0) * through(p.ap, state.armor) })).filter(x => x.v > 0);
   const amount = x => x.n > 1 ? `${x.n} × ${fmt(round1(x.v / x.n))}` : fmt(round1(x.v));
-  if (got.length === 1) return got[0].n > 1 ? amount(got[0]) : "";
-  return got.map(x => `${x.name === "shrapnel" && x.n === 1 ? "1 " : ""}${x.name} ${amount(x)}`).join(", ");
+  if (got.length === 1 && !r.m.overheat) return got[0].n > 1 ? amount(got[0]) : "";
+  const main = got.map(x => `${x.name === "shrapnel" && x.n === 1 ? "1 " : ""}${x.name} ${amount(x)}`).join(", ");
+  const blast = (r.m.overheat || []).filter(p => through(p.ap, state.armor)).map(p => `${p.part} ${fmt(round1(p.damage * through(p.ap, state.armor)))}`);
+  return blast.length ? `plus each overheat blast: ${blast.join(", ")}` : main;
 }
 
 // Demolition force needed to close a spawner: 20 from an explosion inside its opening, 40 from any hit outside.
 // Armor and damage play no part. Warp ships and bulk fabricators need 50 from outside, more than any weapon here has.
 function spawners(r) {
-  const parts = r.m.parts || [];
+  const parts = allParts(r.m);
   const most = list => Math.max(0, ...list.map(p => p.demolition || 0));
   const any = most(parts), blast = most(parts.filter(p => /explosion|charge/.test(p.part)));
   if (any >= 40) return ["💥", `Demolition force ${any}: destroys spawners externally${any < 50 ? " (except warp ships)" : ""}`];
@@ -256,7 +274,7 @@ function spawners(r) {
 }
 
 // Whether the row meets the demolition filter. At 20 it asks about spawners, so only an explosion counts below 40.
-const reaches = (r, need) => need === 20 ? !!spawners(r) : (r.m.parts || []).some(p => p.demolition >= need);
+const reaches = (r, need) => need === 20 ? !!spawners(r) : allParts(r.m).some(p => p.demolition >= need);
 
 function cell(r, column) {
   const td = plainCell(r, column), notes = doubts(r, column[0]), why = notes.filter(Boolean).join("\n");
@@ -298,6 +316,7 @@ function plainCell(r, [key, , get]) {
   let s = TEXT.has(key) || key === "fatal" ? v : key === "ap" ? [...new Set(landing(r).map(p => p.ap))].join(" / ") || "–" : fmt(v);
   if (key === "cap" && v != null && v !== Infinity && r.w.capacity_unit?.startsWith("seconds")) s += " s";
   if ((key === "rel" || key === "secs") && v != null) s += " s";
+  if (key === "shots" && isBeam(r.w, r.m)) s += " s"; // a beam's shots are seconds of firing
   if (key === "secs" && r.m.short) s = "out of ammo";
   const unit = key === "spare" && ("spare" in r.m ? r.m.spare_unit : r.w.spare_unit);
   if (unit === "rounds" && v !== Infinity) s += " rds";
@@ -313,7 +332,7 @@ function render() {
     && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap)
     && (breaking || !state.demo || reaches(r, +state.demo)))
     .flatMap(r => {
-      const m = breaking ? against_part(r.w, r.m, target.part, target.body)
+      const m = breaking ? (target.part ? against_part(r.w, r.m, target.part, target.body) : fastest(r.w, r.m, target.enemy))
         : against(r.w, r.m, state.armor, Math.min(100, Math.max(0, Math.round(+state.durable || 0))) / 100);
       return m ? [{ ...r, m }] : [];
     });
@@ -334,7 +353,7 @@ function render() {
   $("count").textContent = `${new Set(shown.map(r => r.w)).size} weapons, ${shown.length} rows`;
   $("msg").textContent = shown.length ? "" : "No weapons match these filters.";
   $("msg").hidden = shown.length > 0;
-  const url = new URLSearchParams(Object.entries(state).filter(([k, v]) => v && !(k === "sort" && v === (breaking ? "secs" : "sus")) && !(k === "dir" && v === (breaking ? "asc" : "desc"))));
+  const url = new URLSearchParams(Object.entries(state).filter(([k, v]) => v && !(k === "part" && v === FASTEST) && !(k === "sort" && v === (breaking ? "secs" : "sus")) && !(k === "dir" && v === (breaking ? "asc" : "desc"))));
   history.replaceState(null, "", url.size ? "?" + url : location.pathname);
 }
 
@@ -349,9 +368,14 @@ function pickTarget() {
   };
   const faction = fill("fac", [...new Set(enemies.map(e => e.faction))].sort(), x => x);
   const enemy = fill("enemy", enemies.filter(e => e.faction === faction), e => e.name, e => e.name);
-  const part = fill("part", enemy.parts, p => p.name, p => p.name);
+  const part = fill("part", [{ name: FASTEST }, ...enemy.parts], p => p.name, p => p.name === FASTEST ? "Fastest for each weapon" : p.name);
+  if (part.name === FASTEST) {
+    target = { enemy };
+    $("stats").textContent = enemy.parts.filter(p => p.name === p.body).map(p => `${p.name} health ${fmt(p.health)}`).join(" · ");
+    return;
+  }
   const body = enemy.parts.find(p => p.name === part.body);
-  target = { part, body };
+  target = { enemy, part, body };
   const pct = v => `${Math.round(v * 100)}%`;
   $("stats").textContent = [part.health == null ? "Health: main's" : `Health ${fmt(part.health)}${part.extra ? ` + ${fmt(part.extra)}` : ""}`, `Armor ${part.av}`, `Durable ${pct(part.durable)}`,
     ...(part === body ? [] : [`To main ${part.toMain == null ? "varies" : pct(part.toMain)}`]), `Explosion resistance ${pct(part.exdr)}`,
@@ -361,10 +385,37 @@ function pickTarget() {
 
 function start(weapons) {
   rows = weapons.flatMap(w => (w.modes.length ? w.modes : [{}]).map((m, i) => ({
-    w, m, text: plain(`${w.name} ${m.mode || ""}`), aps: [...new Set((m.parts || []).map(p => p.ap))].sort((a, b) => b - a) })));
+    w, m, text: plain(`${w.name} ${m.mode || ""}`), aps: [...new Set(allParts(m).map(p => p.ap))].sort((a, b) => b - a) })));
   for (const [id, key] of [["cat", "category"], ["type", "type"]])
     for (const v of [...new Set(weapons.map(w => w[key]))].sort()) $(id).append(new Option(v, v));
+  $(breaking ? "tab-breakpoints" : "tab-weapons").setAttribute("aria-current", "page");
+  document.body.classList.toggle("breakpoints", breaking);
+  document.title = `${breaking ? "Breakpoints" : "Weapons"} · Ministry of Stats`;
+  if (breaking) {
+    if (!state.enemy) [state.fac, state.enemy, state.part] = ["Automatons", "Hulk Bruiser", FASTEST];
+    pickTarget();
+    for (const id of ["fac", "enemy", "part"]) $(id).onchange = () => {
+      state[id] = $(id).value;
+      if (id !== "part") state.part = FASTEST; // a new enemy starts from Fastest again
+      pickTarget(); buildHead(); render();
+    };
+  }
+  buildHead();
+  ARMOR.forEach((label, i) => $("armor").append(new Option(`${i} - ${label}`, i)));
+  for (const id of ["q", "cat", "type", "ap", "armor", "durable", "demo"]) {
+    $(id).value = state[id];
+    $(id).oninput = () => { state[id] = $(id).value; render(); };
+  }
+  $("bp").checked = state.bp !== "no";
+  $("bp").onchange = () => { state.bp = $("bp").checked ? "" : "no"; render(); };
+  render();
+}
+
+function buildHead() {
+  if (breaking) columns = target.part ? BP_COLS : BEST_COLS;
+  if (!columns.some(c => c[0] === state.sort)) [state.sort, state.dir] = ["secs", "asc"];
   const head = document.querySelector("#t > thead tr");
+  head.replaceChildren();
   for (const [key, label, , tip] of columns) {
     const th = el("th", null, TEXT.has(key) ? "l" : ""), b = el("button", label);
     th.dataset.k = key;
@@ -377,22 +428,6 @@ function start(weapons) {
     th.append(b);
     head.append(th);
   }
-  $(breaking ? "tab-breakpoints" : "tab-weapons").setAttribute("aria-current", "page");
-  document.body.classList.toggle("breakpoints", breaking);
-  document.title = `${breaking ? "Breakpoints" : "Weapons"} · Ministry of Stats`;
-  if (breaking) {
-    if (!state.enemy) [state.fac, state.enemy, state.part] = ["Automatons", "Hulk Bruiser", "Head"];
-    pickTarget();
-    for (const id of ["fac", "enemy", "part"]) $(id).onchange = () => { state[id] = $(id).value; pickTarget(); render(); };
-  }
-  ARMOR.forEach((label, i) => $("armor").append(new Option(`${i} - ${label}`, i)));
-  for (const id of ["q", "cat", "type", "ap", "armor", "durable", "demo"]) {
-    $(id).value = state[id];
-    $(id).oninput = () => { state[id] = $(id).value; render(); };
-  }
-  $("bp").checked = state.bp !== "no";
-  $("bp").onchange = () => { state.bp = $("bp").checked ? "" : "no"; render(); };
-  render();
 }
 
 // Own popup for the "?" marks: built-in tooltips are slow to appear and ignore clicks and keyboard focus.
