@@ -70,6 +70,8 @@ footer a { color: inherit; }
       <select id="armor"><option value="">Ignore (full damage)</option></select></label>
     <label title="How durable the body part is. Each hit does a blend: 0% is all normal damage, 100% all durable damage.">Target durable %
       <input type="number" id="durable" min="0" max="100" step="1" placeholder="0"></label>
+      <label title="Shows weapons with at least this much demolition force in some part of the attack. Armor plays no part.">Demolition threshold
+        <select id="demo"><option value="">Any</option><option value="10">10</option><option value="20">20 - spawners from inside, if explosive</option><option value="30">30</option><option value="40">40 - bug holes and fabricators from outside</option><option value="50">50 - warp ships, stratagem jammers</option><option value="60">60 - gunship facilities, orbital cannons</option></select></label>
     </div>
   </div>
 <main><table id="t"><thead><tr></tr></thead><tbody></tbody></table><div id="msg">Loading…</div></main>
@@ -97,7 +99,7 @@ const spareOf = (w, m) => m && "spare" in m ? m.spare : w.spare; // underbarrels
 const TEXT = new Set(["name", "cat", "type"]);
 const ARMOR = ["Unarmored", "Very light", "Light", "Medium", "Heavy", "Tank I", "Tank II", "Tank III", "Tank IV", "Tank V", "Tank VI"];
 const $ = id => document.getElementById(id);
-const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", durable: "", bp: "", sort: "sus", dir: "desc" }, Object.fromEntries(new URLSearchParams(location.search)));
+const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", durable: "", demo: "", bp: "", sort: "sus", dir: "desc" }, Object.fromEntries(new URLSearchParams(location.search)));
 if (!COLS.some(c => c[0] === state.sort)) state.sort = "sus";
 let rows = [];
 
@@ -162,11 +164,11 @@ function breakdown(r, key) {
 // Armor and damage play no part. Warp ships and bulk fabricators need 50 from outside, more than any weapon here has.
 function spawners(r) {
   const parts = r.m.parts || [];
-  if (parts.some(p => p.demolition >= 40))
-    return "Closes spawners, even from outside bug holes (Bile Titan holes too) and fabricators. Warp ships need an explosion through the door";
-  if (parts.some(p => p.demolition >= 20 && /explosion|charge/.test(p.part)))
-    return "Closes spawners if the explosion goes into the bug hole, fabricator vent or warp ship door";
-  return "";
+  const most = list => Math.max(0, ...list.map(p => p.demolition || 0));
+  const any = most(parts), blast = most(parts.filter(p => /explosion|charge/.test(p.part)));
+  if (any >= 40) return ["💥", `Demolition force ${any}: destroys spawners externally${any < 50 ? " (except warp ships)" : ""}`];
+  if (blast >= 20) return ["💥", `Demolition force ${blast}: destroys spawners internally`];
+  return null;
 }
 
 function cell(r, column) {
@@ -179,12 +181,12 @@ function cell(r, column) {
     td.textContent = "";
     td.append(value);
   }
-  const closes = column[0] === "shot" ? spawners(r) : "";
+  const closes = column[0] === "shot" && spawners(r);
   if (closes) {
-    const icon = el("span", "💥", "boom");
-    icon.dataset.why = closes;
+    const [marks, label] = closes, icon = el("span", marks, "boom");
+    icon.dataset.why = label;
     icon.tabIndex = 0;
-    icon.setAttribute("aria-label", closes);
+    icon.setAttribute("aria-label", label);
     td.prepend(icon);
   }
   if (notes.length) {
@@ -219,7 +221,8 @@ function plainCell(r, [key, , get]) {
 function render() {
   const col = COLS.find(c => c[0] === state.sort), sign = state.dir === "asc" ? 1 : -1, words = state.q.split(/\s+/).map(plain).filter(Boolean);
   const shown = rows.filter(r => words.every(x => r.text.includes(x)) && (!state.cat || r.w.category === state.cat)
-    && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap))
+    && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap)
+    && (!state.demo || (r.m.parts || []).some(p => p.demolition >= +state.demo)))
     .flatMap(r => { const m = against(r.w, r.m, state.armor, Math.min(100, Math.max(0, Math.round(+state.durable || 0))) / 100); return m ? [{ ...r, m }] : []; });
   shown.sort((a, b) => {
     const x = col[2](a), y = col[2](b);
@@ -261,7 +264,7 @@ function start(weapons) {
     head.append(th);
   }
   ARMOR.forEach((label, i) => $("armor").append(new Option(`${i} - ${label}`, i)));
-  for (const id of ["q", "cat", "type", "ap", "armor", "durable"]) {
+  for (const id of ["q", "cat", "type", "ap", "armor", "durable", "demo"]) {
     $(id).value = state[id];
     $(id).oninput = () => { state[id] = $(id).value; render(); };
   }
