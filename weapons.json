@@ -1,0 +1,5355 @@
+[
+ {
+  "name": "AR-23 Liberator",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 640.0,
+    "capacity": 45.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 960.0,
+    "durable_dps": 234.7,
+    "sustained_dps": 561.0,
+    "damage_per_magazine": 4050.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-23P Liberator Penetrator",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 640.0,
+    "capacity": 45.0,
+    "per_shot": 65,
+    "per_shot_durable": 15,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 65,
+      "durable": 15,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 693.3,
+    "durable_dps": 160.0,
+    "sustained_dps": 405.2,
+    "damage_per_magazine": 2925.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-23C Liberator Concussive",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 60,
+  "reload_s": 3.5,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 400.0,
+    "capacity": 60.0,
+    "per_shot": 75,
+    "per_shot_durable": 35,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 75,
+      "durable": 35,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 500.0,
+    "durable_dps": 233.3,
+    "sustained_dps": 360.0,
+    "damage_per_magazine": 4500.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-23A Liberator Carbine",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 2.5,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 920.0,
+    "capacity": 45.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1380.0,
+    "durable_dps": 337.3,
+    "sustained_dps": 745.2,
+    "damage_per_magazine": 4050.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-23L Liberator Legacy",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 660.0,
+    "capacity": 45.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 990.0,
+    "durable_dps": 242.0,
+    "sustained_dps": 571.2,
+    "damage_per_magazine": 4050.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-32 Pacifier",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 40,
+  "reload_s": 2.8,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 700.0,
+    "capacity": 40.0,
+    "per_shot": 55,
+    "per_shot_durable": 10,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 55,
+      "durable": 10,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 641.7,
+    "durable_dps": 116.7,
+    "sustained_dps": 353.2,
+    "damage_per_magazine": 2200.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "AR-59 Suppressor",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 850.0,
+    "capacity": 45.0,
+    "per_shot": 80,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 80,
+      "durable": 20,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1133.3,
+    "durable_dps": 283.3,
+    "sustained_dps": 582.9,
+    "damage_per_magazine": 3600.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "AR-61 Tenderizer",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 35,
+  "reload_s": 3.3,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "600 rpm",
+    "rpm": 600.0,
+    "capacity": 35.0,
+    "per_shot": 105,
+    "per_shot_durable": 30,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 105,
+      "durable": 30,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1050.0,
+    "durable_dps": 300.0,
+    "sustained_dps": 540.4,
+    "damage_per_magazine": 3675.0
+   },
+   {
+    "mode": "850 rpm",
+    "rpm": 850.0,
+    "capacity": 35.0,
+    "per_shot": 105,
+    "per_shot_durable": 30,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 105,
+      "durable": 30,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1487.5,
+    "durable_dps": 425.0,
+    "sustained_dps": 636.9,
+    "damage_per_magazine": 3675.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "AR-2 Coyote",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 45.0,
+    "per_shot": 75,
+    "per_shot_durable": 10,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 75,
+      "durable": 10,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 750.0,
+    "durable_dps": 100.0,
+    "sustained_dps": 450.0,
+    "damage_per_magazine": 3375.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "AR/GL-21 One-Two",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 40,
+  "reload_s": 3.33,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 650.0,
+    "capacity": 40.0,
+    "per_shot": 95,
+    "per_shot_durable": 24,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 95,
+      "durable": 24,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1029.2,
+    "durable_dps": 260.0,
+    "sustained_dps": 541.1,
+    "damage_per_magazine": 3800.0
+   },
+   {
+    "mode": "underbarrel grenade",
+    "rpm": 900,
+    "capacity": 1.0,
+    "per_shot": 650,
+    "per_shot_durable": 650,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 250,
+      "durable": 250,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 400,
+      "durable": 400,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 9750.0,
+    "durable_dps": 9750.0,
+    "sustained_dps": 253.2,
+    "damage_per_magazine": 650.0,
+    "reload_s": 2.5,
+    "spare": 5,
+    "spare_unit": "rounds"
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "BR-14 Adjudicator",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 30,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 550.0,
+    "capacity": 30.0,
+    "per_shot": 95,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 95,
+      "durable": 23,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 870.8,
+    "durable_dps": 210.8,
+    "sustained_dps": 454.3,
+    "damage_per_magazine": 2850.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "StA-52 Assault Rifle",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 56,
+  "reload_s": 4.15,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 790.0,
+    "capacity": 56.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1185.0,
+    "durable_dps": 289.7,
+    "sustained_dps": 599.8,
+    "damage_per_magazine": 5040.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "MA5C Assault Rifle",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 32,
+  "reload_s": 3.17,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 640.0,
+    "capacity": 32.0,
+    "per_shot": 90,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 20,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 960.0,
+    "durable_dps": 213.3,
+    "sustained_dps": 466.8,
+    "damage_per_magazine": 2880.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "AR-11 Arbitrator",
+  "category": "Primary",
+  "type": "Assault Rifle",
+  "capacity": 45,
+  "reload_s": 3.75,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1200.0,
+    "capacity": 45.0,
+    "per_shot": 70,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 70,
+      "durable": 20,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1400.0,
+    "durable_dps": 400.0,
+    "sustained_dps": 525.0,
+    "damage_per_magazine": 3150.0
+   },
+   {
+    "mode": "underbarrel shotgun",
+    "rpm": 80,
+    "capacity": 4.0,
+    "per_shot": 450,
+    "per_shot_durable": 108,
+    "parts": [
+     {
+      "part": "pellets",
+      "damage": 450,
+      "durable": 108,
+      "ap": 3,
+      "count": 9,
+      "demolition": 10
+     }
+    ],
+    "dps": 600.0,
+    "durable_dps": 144.0,
+    "sustained_dps": 327.3,
+    "damage_per_magazine": 1800.0,
+    "reload_s": 2.5,
+    "spare": 20,
+    "spare_unit": "rounds"
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "R-63 Diligence",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 25,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 350.0,
+    "capacity": 25.0,
+    "per_shot": 165,
+    "per_shot_durable": 45,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 165,
+      "durable": 45,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 962.5,
+    "durable_dps": 262.5,
+    "sustained_dps": 566.2,
+    "damage_per_magazine": 4125.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "R-63CS Diligence Counter Sniper",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 15,
+  "reload_s": 3.0,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 350.0,
+    "capacity": 15.0,
+    "per_shot": 200,
+    "per_shot_durable": 50,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 50,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1166.7,
+    "durable_dps": 291.7,
+    "sustained_dps": 538.5,
+    "damage_per_magazine": 3000.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "R-72 Censor",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 20,
+  "reload_s": 2.5,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 400.0,
+    "capacity": 20.0,
+    "per_shot": 165,
+    "per_shot_durable": 45,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 165,
+      "durable": 45,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1100.0,
+    "durable_dps": 300.0,
+    "sustained_dps": 600.0,
+    "damage_per_magazine": 3300.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "R-2124 Constitution",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 5.0,
+  "reload_s": 3.1,
+  "spare": 100,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 60.0,
+    "capacity": 5.0,
+    "per_shot": 180,
+    "per_shot_durable": 50,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 180,
+      "durable": 50,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 180.0,
+    "durable_dps": 50.0,
+    "sustained_dps": 111.1,
+    "damage_per_magazine": 900.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "R-2 Amendment",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 20,
+  "reload_s": 3.45,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 480.0,
+    "capacity": 20.0,
+    "per_shot": 200,
+    "per_shot_durable": 50,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 50,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1600.0,
+    "durable_dps": 400.0,
+    "sustained_dps": 672.3,
+    "damage_per_magazine": 4000.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "R-6 Deadeye",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 8.0,
+  "reload_s": 5.5,
+  "spare": 60,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 100.0,
+    "capacity": 8.0,
+    "per_shot": 300,
+    "per_shot_durable": 100,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 300,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 500.0,
+    "durable_dps": 166.7,
+    "sustained_dps": 233.0,
+    "damage_per_magazine": 2400.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "R-4 Hyena",
+  "category": "Primary",
+  "type": "Marksman Rifle",
+  "capacity": 15,
+  "reload_s": 2.5,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 190.0,
+    "capacity": 15.0,
+    "per_shot": 220,
+    "per_shot_durable": 45,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 220,
+      "durable": 45,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 696.7,
+    "durable_dps": 142.5,
+    "sustained_dps": 456.0,
+    "damage_per_magazine": 3300.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "R-40 Sightliner",
+  "category": "Primary",
+  "type": "Sniper Rifle",
+  "capacity": 10,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 40.0,
+    "capacity": 10.0,
+    "per_shot": 350,
+    "per_shot_durable": 205,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 350,
+      "durable": 205,
+      "ap": 4,
+      "demolition": 10
+     }
+    ],
+    "dps": 233.3,
+    "durable_dps": 136.7,
+    "sustained_dps": 194.4,
+    "damage_per_magazine": 3500.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SMG-37 Defender",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 45,
+  "reload_s": 2.8,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 520.0,
+    "capacity": 45.0,
+    "per_shot": 110,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 110,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 953.3,
+    "durable_dps": 190.7,
+    "sustained_dps": 619.3,
+    "damage_per_magazine": 4950.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SMG-72 Pummeler",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 45,
+  "reload_s": 2.8,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 475.0,
+    "capacity": 45.0,
+    "per_shot": 85,
+    "per_shot_durable": 17,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 85,
+      "durable": 17,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 672.9,
+    "durable_dps": 134.6,
+    "sustained_dps": 450.8,
+    "damage_per_magazine": 3825.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SMG/FLAM-34 Stoker",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 45,
+  "reload_s": 2.8,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 420.0,
+    "capacity": 45.0,
+    "per_shot": 130,
+    "per_shot_durable": 30,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 130,
+      "durable": 30,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 910.0,
+    "durable_dps": 210.0,
+    "sustained_dps": 633.9,
+    "damage_per_magazine": 5850.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "name"
+    ],
+    "why": "The underbarrel flamethrower (150 DPS, AP4) is not in the table: its fuel use is unknown."
+   }
+  ]
+ },
+ {
+  "name": "MP-98 Knight",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 50,
+  "reload_s": 2.5,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1380.0,
+    "capacity": 50.0,
+    "per_shot": 90,
+    "per_shot_durable": 18,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 18,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 2070.0,
+    "durable_dps": 414.0,
+    "sustained_dps": 962.8,
+    "damage_per_magazine": 4500.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SMG-203 Gallant",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 50,
+  "reload_s": 2.5,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1380.0,
+    "capacity": 50.0,
+    "per_shot": 65,
+    "per_shot_durable": 13,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 65,
+      "durable": 13,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1495.0,
+    "durable_dps": 299.0,
+    "sustained_dps": 695.3,
+    "damage_per_magazine": 3250.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SMG-32 Reprimand",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 25,
+  "reload_s": 3.4,
+  "spare": 9,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 490.0,
+    "capacity": 25.0,
+    "per_shot": 140,
+    "per_shot_durable": 32,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 140,
+      "durable": 32,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1143.3,
+    "durable_dps": 261.3,
+    "sustained_dps": 541.7,
+    "damage_per_magazine": 3500.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "StA-11 SMG",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 48,
+  "reload_s": 2.6,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1050.0,
+    "capacity": 48.0,
+    "per_shot": 100,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 100,
+      "durable": 20,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1750.0,
+    "durable_dps": 350.0,
+    "sustained_dps": 898.4,
+    "damage_per_magazine": 4800.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "M7S SMG",
+  "category": "Primary",
+  "type": "Submachine Gun",
+  "capacity": 48,
+  "reload_s": 3.0,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 872.0,
+    "capacity": 48.0,
+    "per_shot": 90,
+    "per_shot_durable": 18,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 18,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1308.0,
+    "durable_dps": 261.6,
+    "sustained_dps": 685.4,
+    "damage_per_magazine": 4320.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SG-8 Punisher",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 16.0,
+  "reload_s": 6.4,
+  "spare": 60,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 16.0,
+    "per_shot": 486,
+    "per_shot_durable": 135,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 486,
+      "durable": 135,
+      "ap": 2,
+      "count": 9,
+      "demolition": 10
+     }
+    ],
+    "dps": 648.0,
+    "durable_dps": 180.0,
+    "sustained_dps": 422.6,
+    "damage_per_magazine": 7776.0,
+    "magazine": [
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 486,
+        "durable": 135,
+        "ap": 2,
+        "count": 9,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 486,
+        "durable": 135,
+        "ap": 2,
+        "count": 9,
+        "demolition": 10
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "SG-8S Slugger",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 16.0,
+  "reload_s": 6.4,
+  "spare": 60,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 16.0,
+    "per_shot": 330,
+    "per_shot_durable": 90,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 330,
+      "durable": 90,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 440.0,
+    "durable_dps": 120.0,
+    "sustained_dps": 287.0,
+    "damage_per_magazine": 5280.0,
+    "magazine": [
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 330,
+        "durable": 90,
+        "ap": 3,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 330,
+        "durable": 90,
+        "ap": 3,
+        "demolition": 10
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "SG-451 Cookout",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 16.0,
+  "reload_s": 6.4,
+  "spare": 60,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 16.0,
+    "per_shot": 320,
+    "per_shot_durable": 60,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 320,
+      "durable": 60,
+      "ap": 2,
+      "count": 20,
+      "demolition": 10
+     }
+    ],
+    "dps": 426.7,
+    "durable_dps": 80.0,
+    "sustained_dps": 278.3,
+    "damage_per_magazine": 5120.0,
+    "magazine": [
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 320,
+        "durable": 60,
+        "ap": 2,
+        "count": 20,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 320,
+        "durable": 60,
+        "ap": 2,
+        "count": 20,
+        "demolition": 10
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "SG-20 Halt",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 16.0,
+  "reload_s": 3.3,
+  "spare": 60,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 16.0,
+    "per_shot": 385,
+    "per_shot_durable": 110,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 385,
+      "durable": 110,
+      "ap": 3,
+      "count": 11,
+      "demolition": 10
+     }
+    ],
+    "dps": 513.3,
+    "durable_dps": 146.7,
+    "sustained_dps": 264.1,
+    "damage_per_magazine": 4040.0,
+    "magazine": [
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 385,
+        "durable": 110,
+        "ap": 3,
+        "count": 11,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 120,
+        "durable": 40,
+        "ap": 2,
+        "count": 20,
+        "demolition": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "alternate",
+    "rpm": 80.0,
+    "capacity": 16.0,
+    "per_shot": 120,
+    "per_shot_durable": 40,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 120,
+      "durable": 40,
+      "ap": 2,
+      "count": 20,
+      "demolition": 10
+     }
+    ],
+    "dps": 160.0,
+    "durable_dps": 53.3,
+    "sustained_dps": 264.1,
+    "damage_per_magazine": 4040.0,
+    "magazine": [
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 385,
+        "durable": 110,
+        "ap": 3,
+        "count": 11,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 8.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 120,
+        "durable": 40,
+        "ap": 2,
+        "count": 20,
+        "demolition": 10
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "SG-225 Breaker",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 16,
+  "reload_s": 2.5,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 300.0,
+    "capacity": 16.0,
+    "per_shot": 396,
+    "per_shot_durable": 88,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 396,
+      "durable": 88,
+      "ap": 2,
+      "count": 11,
+      "demolition": 10
+     }
+    ],
+    "dps": 1980.0,
+    "durable_dps": 440.0,
+    "sustained_dps": 1111.6,
+    "damage_per_magazine": 6336.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SG-225SP Breaker Spray&Pray",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 26,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 330.0,
+    "capacity": 26.0,
+    "per_shot": 288,
+    "per_shot_durable": 80,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 288,
+      "durable": 80,
+      "ap": 2,
+      "count": 16,
+      "demolition": 10
+     }
+    ],
+    "dps": 1584.0,
+    "durable_dps": 440.0,
+    "sustained_dps": 969.0,
+    "damage_per_magazine": 7488.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SG-225IE Breaker Incendiary",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 26,
+  "reload_s": 3.0,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 300.0,
+    "capacity": 26.0,
+    "per_shot": 240,
+    "per_shot_durable": 120,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 240,
+      "durable": 120,
+      "ap": 2,
+      "count": 12,
+      "demolition": 10
+     }
+    ],
+    "dps": 1200.0,
+    "durable_dps": 600.0,
+    "sustained_dps": 761.0,
+    "damage_per_magazine": 6240.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SG-97 Sweeper",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 7.0,
+  "reload_s": 3.3,
+  "spare": 70,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 150.0,
+    "capacity": 7.0,
+    "per_shot": 504,
+    "per_shot_durable": 132,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 504,
+      "durable": 132,
+      "ap": 3,
+      "count": 12,
+      "demolition": 10
+     }
+    ],
+    "dps": 1260.0,
+    "durable_dps": 330.0,
+    "sustained_dps": 578.4,
+    "damage_per_magazine": 3528.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "DBS-2 Double Freedom",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 2.0,
+  "reload_s": 1.5,
+  "spare": 40,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 650.0,
+    "capacity": 2.0,
+    "per_shot": 840,
+    "per_shot_durable": 420,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 840,
+      "durable": 420,
+      "ap": 3,
+      "count": 12,
+      "demolition": 10
+     }
+    ],
+    "dps": 9100.0,
+    "durable_dps": 4550.0,
+    "sustained_dps": 997.3,
+    "damage_per_magazine": 1680.0
+   },
+   {
+    "mode": "both barrels",
+    "rpm": 650,
+    "capacity": 1.0,
+    "per_shot": 1680,
+    "per_shot_durable": 840,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1680,
+      "durable": 840,
+      "ap": 3,
+      "count": 24,
+      "demolition": 10
+     }
+    ],
+    "dps": 18200.0,
+    "durable_dps": 9100.0,
+    "sustained_dps": 1055.1,
+    "damage_per_magazine": 1680.0,
+    "reload_s": 1.5
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "M90A Shotgun",
+  "category": "Primary",
+  "type": "Shotgun",
+  "capacity": 6.0,
+  "reload_s": 4.18,
+  "spare": 44,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 6.0,
+    "per_shot": 726,
+    "per_shot_durable": 264,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 726,
+      "durable": 264,
+      "ap": 2,
+      "count": 11,
+      "demolition": 10
+     }
+    ],
+    "dps": 968.0,
+    "durable_dps": 352.0,
+    "sustained_dps": 501.8,
+    "damage_per_magazine": 4356.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "CB-9 Exploding Crossbow",
+  "category": "Primary",
+  "type": "Explosive",
+  "capacity": 5,
+  "reload_s": 3.3,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 50.0,
+    "capacity": 5.0,
+    "per_shot": 620,
+    "per_shot_durable": 400,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 270,
+      "durable": 50,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 350,
+      "durable": 350,
+      "ap": 3,
+      "demolition": 20
+     }
+    ],
+    "dps": 516.7,
+    "durable_dps": 333.3,
+    "sustained_dps": 333.3,
+    "damage_per_magazine": 3100.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "R-36 Eruptor",
+  "category": "Primary",
+  "type": "Explosive",
+  "capacity": 5,
+  "reload_s": 4.7,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 32.0,
+    "capacity": 5.0,
+    "per_shot": 565,
+    "per_shot_durable": 375,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 230,
+      "durable": 115,
+      "ap": 4,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 225,
+      "durable": 225,
+      "ap": 3,
+      "demolition": 20
+     },
+     {
+      "part": "shrapnel",
+      "damage": 110,
+      "durable": 35,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 301.3,
+    "durable_dps": 200.0,
+    "sustained_dps": 200.7,
+    "damage_per_magazine": 2825.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "GL-15 Evictor",
+  "category": "Primary",
+  "type": "Explosive",
+  "capacity": 4.0,
+  "reload_s": 2.75,
+  "spare": 32,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 60.0,
+    "capacity": 4.0,
+    "per_shot": 490,
+    "per_shot_durable": 442,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 50,
+      "durable": 2,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 440,
+      "durable": 440,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 490.0,
+    "durable_dps": 442.0,
+    "sustained_dps": 290.4,
+    "damage_per_magazine": 1960.0
+   }
+  ],
+  "spare_unit": "rounds"
+ },
+ {
+  "name": "PLAS-1 Scorcher",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 20,
+  "reload_s": 2.5,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 350.0,
+    "capacity": 20.0,
+    "per_shot": 200,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 100,
+      "durable": 50,
+      "ap": 2,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 100,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1166.7,
+    "durable_dps": 875.0,
+    "sustained_dps": 674.7,
+    "damage_per_magazine": 4000.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "PLAS-101 Purifier",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 15,
+  "reload_s": 2.5,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "uncharged",
+    "rpm": 1000,
+    "capacity": 15.0,
+    "per_shot": 175.0,
+    "per_shot_durable": 125.0,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 100.0,
+      "durable": 50.0,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 75,
+      "durable": 75,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 2916.7,
+    "durable_dps": 2083.3,
+    "sustained_dps": 772.1,
+    "damage_per_magazine": 2625.0
+   },
+   {
+    "mode": "charged",
+    "rpm": 60,
+    "capacity": 15.0,
+    "per_shot": 500,
+    "per_shot_durable": 400,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 500.0,
+    "durable_dps": 400.0,
+    "sustained_dps": 428.6,
+    "damage_per_magazine": 7500.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   },
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "charged"
+   }
+  ]
+ },
+ {
+  "name": "PLAS-39 Accelerator Rifle",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 9,
+  "reload_s": 2.7,
+  "spare": 12,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 133,
+    "capacity": 9.0,
+    "per_shot": 350,
+    "per_shot_durable": 225,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 250,
+      "durable": 125,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 100,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 775.8,
+    "durable_dps": 498.8,
+    "sustained_dps": 466.0,
+    "damage_per_magazine": 3150.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "standard"
+   }
+  ]
+ },
+ {
+  "name": "SG-8P Punisher Plasma",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 10,
+  "reload_s": 2.5,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 80.0,
+    "capacity": 10.0,
+    "per_shot": 225,
+    "per_shot_durable": 225,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 225,
+      "durable": 225,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 300.0,
+    "durable_dps": 300.0,
+    "sustained_dps": 225.0,
+    "damage_per_magazine": 2250.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "LAS-22 Shear",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 4.0,
+  "reload_s": 3.0,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "beam",
+    "rpm": 60,
+    "capacity": 4.0,
+    "per_shot": 350,
+    "per_shot_durable": 70,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 350,
+      "durable": 70,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 350.0,
+    "durable_dps": 70.0,
+    "sustained_dps": 342.9,
+    "damage_per_magazine": 2400.0,
+    "magazine": [
+     {
+      "rounds": 4.0,
+      "parts": [
+       {
+        "part": "direct",
+        "damage": 350,
+        "durable": 70,
+        "ap": 2,
+        "demolition": 10
+       }
+      ]
+     },
+     {
+      "rounds": 1,
+      "parts": [
+       {
+        "part": "projectile",
+        "damage": 700,
+        "durable": 700,
+        "ap": 5,
+        "demolition": 20
+       },
+       {
+        "part": "explosion",
+        "damage": 300,
+        "durable": 300,
+        "ap": 3,
+        "demolition": 20
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "mode": "overheat blast",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 1000,
+    "per_shot_durable": 1000,
+    "parts": [
+     {
+      "part": "projectile",
+      "damage": 700,
+      "durable": 700,
+      "ap": 5,
+      "demolition": 20
+     },
+     {
+      "part": "explosion",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 20
+     }
+    ],
+    "reload_s": null
+   }
+  ],
+  "capacity_unit": "seconds to overheat",
+  "spare_unit": "heat sinks",
+  "uncertain": [
+   {
+    "columns": [
+     "sus",
+     "sdur",
+     "mag"
+    ],
+    "why": "Includes one overheat blast per heat sink, so assumes you always fire until it overheats.",
+    "mode": "beam"
+   }
+  ]
+ },
+ {
+  "name": "LAS-5 Scythe",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 8.0,
+  "reload_s": 3.0,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "beam",
+    "rpm": 60,
+    "capacity": 8.0,
+    "per_shot": 350,
+    "per_shot_durable": 70,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 350,
+      "durable": 70,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 350.0,
+    "durable_dps": 70.0,
+    "sustained_dps": 254.5,
+    "damage_per_magazine": 2800.0
+   }
+  ],
+  "capacity_unit": "seconds to overheat",
+  "spare_unit": "heat sinks"
+ },
+ {
+  "name": "LAS-12 Sai",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 50,
+  "reload_s": 2.0,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 800.0,
+    "capacity": 50.0,
+    "per_shot": 80,
+    "per_shot_durable": 4,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 80,
+      "durable": 4,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1066.7,
+    "durable_dps": 53.3,
+    "sustained_dps": 695.7,
+    "damage_per_magazine": 4000.0
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "spare_unit": "heat sinks"
+ },
+ {
+  "name": "LAS-13 Trident",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 10,
+  "reload_s": 2.9,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "all 6 beams",
+    "rpm": 300,
+    "capacity": 10.0,
+    "per_shot": 360,
+    "per_shot_durable": 36,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 360,
+      "durable": 36,
+      "ap": 2,
+      "count": 6,
+      "demolition": 10
+     }
+    ],
+    "dps": 1800.0,
+    "durable_dps": 180.0,
+    "sustained_dps": 734.7,
+    "damage_per_magazine": 3600.0
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "spare_unit": "heat sinks"
+ },
+ {
+  "name": "LAS-16 Sickle",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 106,
+  "reload_s": 1.9,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 750.0,
+    "capacity": 106.0,
+    "per_shot": 60,
+    "per_shot_durable": 6,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 60,
+      "durable": 6,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 750.0,
+    "durable_dps": 75.0,
+    "sustained_dps": 612.7,
+    "damage_per_magazine": 6360.0
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "spare_unit": "heat sinks",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "LAS-17 Double-Edge Sickle",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": null,
+  "reload_s": 2.8,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "heat from 25%",
+    "rpm": 700.0,
+    "capacity": null,
+    "per_shot": 55,
+    "per_shot_durable": 5,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 55,
+      "durable": 5,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 641.7,
+    "durable_dps": 58.3,
+    "sustained_dps": 641.7
+   },
+   {
+    "mode": "heat from 50%",
+    "rpm": 700.0,
+    "capacity": null,
+    "per_shot": 70,
+    "per_shot_durable": 7,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 70,
+      "durable": 7,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 816.7,
+    "durable_dps": 81.7,
+    "sustained_dps": 816.7
+   },
+   {
+    "mode": "heat from 95%",
+    "rpm": 700.0,
+    "capacity": null,
+    "per_shot": 70,
+    "per_shot_durable": 7,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 70,
+      "durable": 7,
+      "ap": 4,
+      "demolition": 10
+     }
+    ],
+    "dps": 816.7,
+    "durable_dps": 81.7,
+    "sustained_dps": 816.7
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "endless": true,
+  "spare_unit": "heat sinks",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "R/40-K Hot-shot Marksman Rifle",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 12,
+  "reload_s": 2.9,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 210.0,
+    "capacity": 12.0,
+    "per_shot": 275,
+    "per_shot_durable": 40,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 275,
+      "durable": 40,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 962.5,
+    "durable_dps": 140.0,
+    "sustained_dps": 521.4,
+    "damage_per_magazine": 3300.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "ARC-12 Blitzer",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": "unlimited",
+  "modes": [
+   {
+    "mode": "arc",
+    "rpm": 45.0,
+    "capacity": null,
+    "per_shot": 250,
+    "per_shot_durable": 175,
+    "parts": [
+     {
+      "part": "arc",
+      "damage": 250,
+      "durable": 175,
+      "ap": 3,
+      "count": 5,
+      "demolition": 10
+     }
+    ],
+    "dps": 187.5,
+    "durable_dps": 131.2,
+    "sustained_dps": 187.5
+   }
+  ],
+  "endless": true,
+  "spare_unit": null
+ },
+ {
+  "name": "JAR-5 Dominator",
+  "category": "Primary",
+  "type": "Special",
+  "capacity": 15,
+  "reload_s": 3.8,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 250.0,
+    "capacity": 15.0,
+    "per_shot": 275,
+    "per_shot_durable": 90,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 275,
+      "durable": 90,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1145.8,
+    "durable_dps": 375.0,
+    "sustained_dps": 557.4,
+    "damage_per_magazine": 4125.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "FLAM-66 Torcher",
+  "category": "Primary",
+  "type": "Special",
+  "capacity": 100,
+  "reload_s": 3.15,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "spray",
+    "rpm": 480,
+    "capacity": 100,
+    "per_shot": 18.75,
+    "per_shot_durable": 18.75,
+    "parts": [
+     {
+      "part": "spray",
+      "damage": 18.75,
+      "durable": 18.75,
+      "ap": 4
+     }
+    ],
+    "dps": 150.0,
+    "durable_dps": 150.0,
+    "sustained_dps": 119.8,
+    "damage_per_magazine": 1875.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "VG-70 Variable",
+  "category": "Primary",
+  "type": "Special",
+  "capacity": 49,
+  "reload_s": 3.5,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "auto 750 rpm",
+    "rpm": 750,
+    "capacity": 49.0,
+    "per_shot": 85,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 85,
+      "durable": 23,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1062.5,
+    "durable_dps": 287.5,
+    "sustained_dps": 561.3,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "auto 550 rpm",
+    "rpm": 550,
+    "capacity": 49.0,
+    "per_shot": 85,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 85,
+      "durable": 23,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 779.2,
+    "durable_dps": 210.8,
+    "sustained_dps": 470.9,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "auto 300 rpm",
+    "rpm": 300,
+    "capacity": 49.0,
+    "per_shot": 85,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 85,
+      "durable": 23,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 425.0,
+    "durable_dps": 115.0,
+    "sustained_dps": 313.2,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "volley 750 rpm",
+    "rpm": 750,
+    "capacity": 7.0,
+    "per_shot": 595,
+    "per_shot_durable": 161,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 595,
+      "durable": 161,
+      "ap": 2,
+      "count": 7,
+      "demolition": 10
+     }
+    ],
+    "dps": 7437.5,
+    "durable_dps": 2012.5,
+    "sustained_dps": 1025.9,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "volley 550 rpm",
+    "rpm": 550,
+    "capacity": 7.0,
+    "per_shot": 595,
+    "per_shot_durable": 161,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 595,
+      "durable": 161,
+      "ap": 2,
+      "count": 7,
+      "demolition": 10
+     }
+    ],
+    "dps": 5454.2,
+    "durable_dps": 1475.8,
+    "sustained_dps": 976.9,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "volley 300 rpm",
+    "rpm": 300,
+    "capacity": 7.0,
+    "per_shot": 595,
+    "per_shot_durable": 161,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 595,
+      "durable": 161,
+      "ap": 2,
+      "count": 7,
+      "demolition": 10
+     }
+    ],
+    "dps": 2975.0,
+    "durable_dps": 805.0,
+    "sustained_dps": 850.0,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "total 750 rpm",
+    "rpm": 750,
+    "capacity": 1.0,
+    "per_shot": 4165,
+    "per_shot_durable": 1127,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 4165,
+      "durable": 1127,
+      "ap": 2,
+      "count": 49,
+      "demolition": 10
+     }
+    ],
+    "dps": 52062.5,
+    "durable_dps": 14087.5,
+    "sustained_dps": 1163.4,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "total 550 rpm",
+    "rpm": 550,
+    "capacity": 1.0,
+    "per_shot": 4165,
+    "per_shot_durable": 1127,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 4165,
+      "durable": 1127,
+      "ap": 2,
+      "count": 49,
+      "demolition": 10
+     }
+    ],
+    "dps": 38179.2,
+    "durable_dps": 10330.8,
+    "sustained_dps": 1154.0,
+    "damage_per_magazine": 4165.0
+   },
+   {
+    "mode": "total 300 rpm",
+    "rpm": 300,
+    "capacity": 1.0,
+    "per_shot": 4165,
+    "per_shot_durable": 1127,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 4165,
+      "durable": 1127,
+      "ap": 2,
+      "count": 49,
+      "demolition": 10
+     }
+    ],
+    "dps": 20825.0,
+    "durable_dps": 5635.0,
+    "sustained_dps": 1125.7,
+    "damage_per_magazine": 4165.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "P-2 Peacemaker",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 15,
+  "reload_s": 1.8,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 900.0,
+    "capacity": 15.0,
+    "per_shot": 100,
+    "per_shot_durable": 32,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 100,
+      "durable": 32,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1500.0,
+    "durable_dps": 480.0,
+    "sustained_dps": 535.7,
+    "damage_per_magazine": 1500.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-4 Senator",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 6.0,
+  "reload_s": 2.8,
+  "spare": 40,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 200.0,
+    "capacity": 6.0,
+    "per_shot": 225,
+    "per_shot_durable": 75,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 225,
+      "durable": 75,
+      "ap": 4,
+      "demolition": 10
+     }
+    ],
+    "dps": 750.0,
+    "durable_dps": 250.0,
+    "sustained_dps": 293.5,
+    "damage_per_magazine": 1350.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "P-69 Veto",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 12.0,
+  "reload_s": 3.3,
+  "spare": 90,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 750.0,
+    "capacity": 12.0,
+    "per_shot": 105,
+    "per_shot_durable": 35,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 105,
+      "durable": 35,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1312.5,
+    "durable_dps": 437.5,
+    "sustained_dps": 295.8,
+    "damage_per_magazine": 1260.0
+   }
+  ],
+  "spare_unit": "rounds"
+ },
+ {
+  "name": "P-113 Verdict",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 10,
+  "reload_s": 2.0,
+  "spare": 10,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 450.0,
+    "capacity": 10.0,
+    "per_shot": 140,
+    "per_shot_durable": 32,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 140,
+      "durable": 32,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1050.0,
+    "durable_dps": 240.0,
+    "sustained_dps": 420.0,
+    "damage_per_magazine": 1400.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "P-19 Redeemer",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 31,
+  "reload_s": 2.1,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1100.0,
+    "capacity": 31.0,
+    "per_shot": 70,
+    "per_shot_durable": 12,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 70,
+      "durable": 12,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1283.3,
+    "durable_dps": 220.0,
+    "sustained_dps": 572.4,
+    "damage_per_magazine": 2170.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "M6C/SOCOM Pistol",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 12,
+  "reload_s": 1.5,
+  "spare": 10,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 900.0,
+    "capacity": 12.0,
+    "per_shot": 125,
+    "per_shot_durable": 28,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 125,
+      "durable": 28,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1875.0,
+    "durable_dps": 420.0,
+    "sustained_dps": 652.2,
+    "damage_per_magazine": 1500.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "P-40-K Bolt Pistol",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 6,
+  "reload_s": 2.45,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 150.0,
+    "capacity": 6.0,
+    "per_shot": 500,
+    "per_shot_durable": 290,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 325,
+      "durable": 115,
+      "ap": 4,
+      "demolition": 20
+     },
+     {
+      "part": "explosion",
+      "damage": 175,
+      "durable": 175,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1250.0,
+    "durable_dps": 725.0,
+    "sustained_dps": 618.6,
+    "damage_per_magazine": 3000.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-44 Mist",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 25,
+  "reload_s": 2.3,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 400.0,
+    "capacity": 25.0,
+    "per_shot": 110,
+    "per_shot_durable": 18,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 110,
+      "durable": 18,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 733.3,
+    "durable_dps": 120.0,
+    "sustained_dps": 454.5,
+    "damage_per_magazine": 2750.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-92 Warrant",
+  "category": "Secondary",
+  "type": "Pistol",
+  "capacity": 13,
+  "reload_s": 1.15,
+  "spare": 7,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 450.0,
+    "capacity": 13.0,
+    "per_shot": 80,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 80,
+      "durable": 20,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 600.0,
+    "durable_dps": 150.0,
+    "sustained_dps": 360.7,
+    "damage_per_magazine": 1040.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "CQC-2 Saber",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 150.0,
+    "capacity": null,
+    "per_shot": 188,
+    "per_shot_durable": 98,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 188,
+      "durable": 98,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 470.0,
+    "durable_dps": 245.0,
+    "sustained_dps": 470.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "CQC-42 Machete",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 72,
+    "capacity": null,
+    "per_shot": 300,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 300,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 360.0,
+    "durable_dps": 180.0,
+    "sustained_dps": 360.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null
+ },
+ {
+  "name": "CQC-19 Stun Lance",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 117.0,
+    "capacity": null,
+    "per_shot": 165,
+    "per_shot_durable": 83,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 165,
+      "durable": 83,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 321.8,
+    "durable_dps": 161.8,
+    "sustained_dps": 321.8
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "CQC-30 Stun Baton",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 150.0,
+    "capacity": null,
+    "per_shot": 120,
+    "per_shot_durable": 60,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 120,
+      "durable": 60,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 300.0,
+    "durable_dps": 150.0,
+    "sustained_dps": 300.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "CQC-72 Entrenchment Tool",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 150.0,
+    "capacity": null,
+    "per_shot": 165,
+    "per_shot_durable": 83,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 165,
+      "durable": 83,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 412.5,
+    "durable_dps": 207.5,
+    "sustained_dps": 412.5
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "CQC-5 Combat Hatchet",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 100.0,
+    "capacity": null,
+    "per_shot": 240,
+    "per_shot_durable": 120,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 240,
+      "durable": 120,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 400.0,
+    "durable_dps": 200.0,
+    "sustained_dps": 400.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "LAS-7 Dagger",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 6.667,
+  "reload_s": 1.8,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "beam",
+    "rpm": 60,
+    "capacity": 6.667,
+    "per_shot": 250,
+    "per_shot_durable": 50,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 250,
+      "durable": 50,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 250.0,
+    "durable_dps": 50.0,
+    "sustained_dps": 196.9,
+    "damage_per_magazine": 1666.8
+   }
+  ],
+  "capacity_unit": "seconds to overheat",
+  "spare_unit": "heat sinks",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "LAS-58 Talon",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 7,
+  "reload_s": 3.0,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 750.0,
+    "capacity": 7.0,
+    "per_shot": 200,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 20,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 2500.0,
+    "durable_dps": 250.0,
+    "sustained_dps": 393.3,
+    "damage_per_magazine": 1400.0
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "spare_unit": "heat sinks",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "PLAS-15 Loyalist",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 8,
+  "reload_s": 1.85,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "uncharged",
+    "rpm": 1000,
+    "capacity": 8.0,
+    "per_shot": 150.0,
+    "per_shot_durable": 112.5,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 75.0,
+      "durable": 37.5,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 75,
+      "durable": 75,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 2500.0,
+    "durable_dps": 1875.0,
+    "sustained_dps": 515.0,
+    "damage_per_magazine": 1200.0
+   },
+   {
+    "mode": "charged",
+    "rpm": 80,
+    "capacity": 8.0,
+    "per_shot": 375,
+    "per_shot_durable": 300,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 150,
+      "durable": 75,
+      "ap": 3,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 225,
+      "durable": 225,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 500.0,
+    "durable_dps": 400.0,
+    "sustained_dps": 382.2,
+    "damage_per_magazine": 3000.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   },
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "charged"
+   }
+  ]
+ },
+ {
+  "name": "GP-31 Grenade Pistol",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 1.0,
+  "reload_s": 2.0,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 900.0,
+    "capacity": 1.0,
+    "per_shot": 650,
+    "per_shot_durable": 650,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 250,
+      "durable": 250,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 400,
+      "durable": 400,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 9750.0,
+    "durable_dps": 9750.0,
+    "sustained_dps": 314.5,
+    "damage_per_magazine": 650.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "GP-20 Ultimatum",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 1,
+  "reload_s": 3.0,
+  "spare": 1,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 900.0,
+    "capacity": 1.0,
+    "per_shot": 3000,
+    "per_shot_durable": 3000,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 6,
+      "demolition": 40
+     },
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 6,
+      "demolition": 40
+     }
+    ],
+    "dps": 45000.0,
+    "durable_dps": 45000.0,
+    "sustained_dps": 978.3,
+    "damage_per_magazine": 3000.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "SG-22 Bushwhacker",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 3.0,
+  "reload_s": 1.8,
+  "spare": 30,
+  "modes": [
+   {
+    "mode": "semi",
+    "rpm": 650,
+    "capacity": 3.0,
+    "per_shot": 486,
+    "per_shot_durable": 135,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 486,
+      "durable": 135,
+      "ap": 2,
+      "count": 9,
+      "demolition": 10
+     }
+    ],
+    "dps": 5265.0,
+    "durable_dps": 1462.5,
+    "sustained_dps": 702.0,
+    "damage_per_magazine": 1458.0
+   },
+   {
+    "mode": "all barrels",
+    "rpm": 650,
+    "capacity": 1.0,
+    "per_shot": 1458,
+    "per_shot_durable": 405,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1458,
+      "durable": 405,
+      "ap": 2,
+      "count": 27,
+      "demolition": 10
+     }
+    ],
+    "dps": 15795.0,
+    "durable_dps": 4387.5,
+    "sustained_dps": 770.5,
+    "damage_per_magazine": 1458.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "P-33 Missile Pistol",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 1,
+  "reload_s": 2.7,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 60.0,
+    "capacity": 1.0,
+    "per_shot": 1300,
+    "per_shot_durable": 1300,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 5,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 1300.0,
+    "durable_dps": 1300.0,
+    "sustained_dps": 351.4,
+    "damage_per_magazine": 1300.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-34 Breacher",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 1,
+  "reload_s": 2.68,
+  "spare": 2,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 20.0,
+    "capacity": 1.0,
+    "per_shot": 2060,
+    "per_shot_durable": 2000,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 60,
+      "durable": 0,
+      "ap": 4,
+      "demolition": 15
+     },
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 7,
+      "demolition": 30
+     }
+    ],
+    "dps": 686.7,
+    "durable_dps": 666.7,
+    "sustained_dps": 362.7,
+    "damage_per_magazine": 2060.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-35 Re-Educator",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 6,
+  "reload_s": 3.0,
+  "spare": 2,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 110.0,
+    "capacity": 6.0,
+    "per_shot": 60,
+    "per_shot_durable": 10,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 60,
+      "durable": 10,
+      "ap": 4,
+      "demolition": 1
+     }
+    ],
+    "dps": 110.0,
+    "durable_dps": 18.3,
+    "sustained_dps": 57.4,
+    "damage_per_magazine": 360.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "P-72 Crisper",
+  "category": "Secondary",
+  "type": "Special",
+  "capacity": 50,
+  "reload_s": 2.35,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "spray",
+    "rpm": 486,
+    "capacity": 50,
+    "per_shot": 18.52,
+    "per_shot_durable": 18.52,
+    "parts": [
+     {
+      "part": "spray",
+      "damage": 18.52,
+      "durable": 18.52,
+      "ap": 4
+     }
+    ],
+    "dps": 150.0,
+    "durable_dps": 150.0,
+    "sustained_dps": 108.6,
+    "damage_per_magazine": 925.9
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "CQC-1 One True Flag",
+  "category": "Support",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 117.0,
+    "capacity": null,
+    "per_shot": 200,
+    "per_shot_durable": 100,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 390.0,
+    "durable_dps": 195.0,
+    "sustained_dps": 390.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "melee"
+   }
+  ]
+ },
+ {
+  "name": "CQC-9 Defoliation Tool",
+  "category": "Support",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": 60,
+    "capacity": null,
+    "per_shot": 450,
+    "per_shot_durable": 325,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 450,
+      "durable": 325,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 450.0,
+    "durable_dps": 325.0,
+    "sustained_dps": 450.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null
+ },
+ {
+  "name": "CQC-20 Breaching Hammer",
+  "category": "Support",
+  "type": "Melee",
+  "capacity": 1,
+  "reload_s": null,
+  "spare": 10,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 300,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 300,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ]
+   },
+   {
+    "mode": "with charge",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 2500,
+    "per_shot_durable": 2350,
+    "parts": [
+     {
+      "part": "swing",
+      "damage": 300,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "charge",
+      "damage": 2200,
+      "durable": 2200,
+      "ap": 6,
+      "demolition": 30
+     }
+    ],
+    "reload_s": 1.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null
+ },
+ {
+  "name": "M-105 Stalwart",
+  "category": "Support",
+  "type": "Machine Gun",
+  "capacity": 250,
+  "reload_s": 5.8,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "700 rpm",
+    "rpm": 700.0,
+    "capacity": 250.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1050.0,
+    "durable_dps": 256.7,
+    "sustained_dps": 826.3,
+    "damage_per_magazine": 22500.0
+   },
+   {
+    "mode": "850 rpm",
+    "rpm": 850.0,
+    "capacity": 250.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1275.0,
+    "durable_dps": 311.7,
+    "sustained_dps": 959.6,
+    "damage_per_magazine": 22500.0
+   },
+   {
+    "mode": "1150 rpm",
+    "rpm": 1150.0,
+    "capacity": 250.0,
+    "per_shot": 90,
+    "per_shot_durable": 22,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 22,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 1725.0,
+    "durable_dps": 421.7,
+    "sustained_dps": 1194.0,
+    "damage_per_magazine": 22500.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "MG-43 Machine Gun",
+  "category": "Support",
+  "type": "Machine Gun",
+  "capacity": 175,
+  "reload_s": 4.5,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "630 rpm",
+    "rpm": 630.0,
+    "capacity": 175.0,
+    "per_shot": 90,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 23,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 945.0,
+    "durable_dps": 241.5,
+    "sustained_dps": 744.1,
+    "damage_per_magazine": 15750.0
+   },
+   {
+    "mode": "760 rpm",
+    "rpm": 760.0,
+    "capacity": 175.0,
+    "per_shot": 90,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 23,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1140.0,
+    "durable_dps": 291.3,
+    "sustained_dps": 859.9,
+    "damage_per_magazine": 15750.0
+   },
+   {
+    "mode": "900 rpm",
+    "rpm": 900.0,
+    "capacity": 175.0,
+    "per_shot": 90,
+    "per_shot_durable": 23,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 90,
+      "durable": 23,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1350.0,
+    "durable_dps": 345.0,
+    "sustained_dps": 974.2,
+    "damage_per_magazine": 15750.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "MG-206 Heavy Machine Gun",
+  "category": "Support",
+  "type": "Machine Gun",
+  "capacity": 100,
+  "reload_s": 5.5,
+  "spare": 2,
+  "modes": [
+   {
+    "mode": "450 rpm",
+    "rpm": 450.0,
+    "capacity": 100.0,
+    "per_shot": 150,
+    "per_shot_durable": 35,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 150,
+      "durable": 35,
+      "ap": 4,
+      "demolition": 15
+     }
+    ],
+    "dps": 1125.0,
+    "durable_dps": 262.5,
+    "sustained_dps": 796.5,
+    "damage_per_magazine": 15000.0
+   },
+   {
+    "mode": "600 rpm",
+    "rpm": 600.0,
+    "capacity": 100.0,
+    "per_shot": 150,
+    "per_shot_durable": 35,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 150,
+      "durable": 35,
+      "ap": 4,
+      "demolition": 15
+     }
+    ],
+    "dps": 1500.0,
+    "durable_dps": 350.0,
+    "sustained_dps": 967.7,
+    "damage_per_magazine": 15000.0
+   },
+   {
+    "mode": "750 rpm",
+    "rpm": 750.0,
+    "capacity": 100.0,
+    "per_shot": 150,
+    "per_shot_durable": 35,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 150,
+      "durable": 35,
+      "ap": 4,
+      "demolition": 15
+     }
+    ],
+    "dps": 1875.0,
+    "durable_dps": 437.5,
+    "sustained_dps": 1111.1,
+    "damage_per_magazine": 15000.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "RS-422 Railgun",
+  "category": "Support",
+  "type": "Precision",
+  "capacity": 1,
+  "reload_s": 1.25,
+  "spare": 20,
+  "modes": [
+   {
+    "mode": "safe",
+    "rpm": 33,
+    "capacity": 1.0,
+    "per_shot": 600,
+    "per_shot_durable": 225,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 600,
+      "durable": 225,
+      "ap": 5,
+      "demolition": 10
+     }
+    ],
+    "dps": 330.0,
+    "durable_dps": 123.8,
+    "sustained_dps": 195.6,
+    "damage_per_magazine": 600.0
+   },
+   {
+    "mode": "unsafe, 99.99% charge",
+    "rpm": 20,
+    "capacity": 1.0,
+    "per_shot": 1500.0,
+    "per_shot_durable": 562.5,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1500.0,
+      "durable": 562.5,
+      "ap": 5,
+      "demolition": 10
+     }
+    ],
+    "dps": 500.0,
+    "durable_dps": 187.5,
+    "sustained_dps": 352.9,
+    "damage_per_magazine": 1500.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "safe"
+   },
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "unsafe, 99.99% charge"
+   }
+  ]
+ },
+ {
+  "name": "S-11 Speargun",
+  "category": "Support",
+  "type": "Precision",
+  "capacity": 1,
+  "reload_s": 2.5,
+  "spare": 12,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 60.0,
+    "capacity": 1.0,
+    "per_shot": 653,
+    "per_shot_durable": 278,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 650,
+      "durable": 275,
+      "ap": 5,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 3,
+      "durable": 3,
+      "ap": 6,
+      "demolition": 30
+     }
+    ],
+    "dps": 653.0,
+    "durable_dps": 278.0,
+    "sustained_dps": 186.6,
+    "damage_per_magazine": 653.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "APW-1 Anti-Materiel Rifle",
+  "category": "Support",
+  "type": "Precision",
+  "capacity": 7,
+  "reload_s": 3.0,
+  "spare": 8,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 400.0,
+    "capacity": 7.0,
+    "per_shot": 450,
+    "per_shot_durable": 225,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 450,
+      "durable": 225,
+      "ap": 4,
+      "demolition": 20
+     }
+    ],
+    "dps": 3000.0,
+    "durable_dps": 1500.0,
+    "sustained_dps": 777.8,
+    "damage_per_magazine": 3150.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "PLAS-45 Epoch",
+  "category": "Support",
+  "type": "Explosive",
+  "capacity": 3,
+  "reload_s": 5.15,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "uncharged",
+    "rpm": 60,
+    "capacity": 3.0,
+    "per_shot": 900,
+    "per_shot_durable": 700,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 400,
+      "durable": 200,
+      "ap": 4,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 500,
+      "durable": 500,
+      "ap": 4,
+      "demolition": 10
+     }
+    ],
+    "dps": 900.0,
+    "durable_dps": 700.0,
+    "sustained_dps": 331.3,
+    "damage_per_magazine": 2700.0
+   },
+   {
+    "mode": "charged",
+    "rpm": 24,
+    "capacity": 3.0,
+    "per_shot": 1600,
+    "per_shot_durable": 1200,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 800,
+      "durable": 400,
+      "ap": 5,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 800,
+      "durable": 800,
+      "ap": 5,
+      "demolition": 30
+     }
+    ],
+    "dps": 640.0,
+    "durable_dps": 480.0,
+    "sustained_dps": 379.4,
+    "damage_per_magazine": 4800.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "uncharged"
+   },
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "charged"
+   }
+  ]
+ },
+ {
+  "name": "GL-21 Grenade Launcher",
+  "category": "Support",
+  "type": "Explosive",
+  "capacity": 10,
+  "reload_s": 3.5,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 160.0,
+    "capacity": 10.0,
+    "per_shot": 420,
+    "per_shot_durable": 402,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 20,
+      "durable": 2,
+      "ap": 0,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 400,
+      "durable": 400,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 1120.0,
+    "durable_dps": 1072.0,
+    "sustained_dps": 579.3,
+    "damage_per_magazine": 4200.0
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "GL-52 De-Escalator",
+  "category": "Support",
+  "type": "Explosive",
+  "capacity": 6.0,
+  "reload_s": 6.0,
+  "spare": 40,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 200.0,
+    "capacity": 6.0,
+    "per_shot": 120,
+    "per_shot_durable": 72,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 20,
+      "durable": 2,
+      "ap": 0,
+      "demolition": 10
+     },
+     {
+      "part": "arc",
+      "damage": 100,
+      "durable": 70,
+      "ap": 4,
+      "demolition": 20
+     }
+    ],
+    "dps": 400.0,
+    "durable_dps": 240.0,
+    "sustained_dps": 92.3,
+    "damage_per_magazine": 720.0
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot",
+     "sus",
+     "mag"
+    ],
+    "why": "Counts one arc hit, no chaining"
+   },
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "FLAM-40 Flame Thrower",
+  "category": "Support",
+  "type": "Spray",
+  "capacity": 150,
+  "reload_s": 3.9,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "spray",
+    "rpm": 484,
+    "capacity": 150,
+    "per_shot": 18.6,
+    "per_shot_durable": 18.6,
+    "parts": [
+     {
+      "part": "spray",
+      "damage": 18.6,
+      "durable": 18.6,
+      "ap": 4
+     }
+    ],
+    "dps": 150.0,
+    "durable_dps": 150.0,
+    "sustained_dps": 124.0,
+    "damage_per_magazine": 2789.3
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "TX-41 Sterilizer",
+  "category": "Support",
+  "type": "Spray",
+  "capacity": 125,
+  "reload_s": 3.9,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "spray",
+    "rpm": 484,
+    "capacity": 125,
+    "per_shot": 3.1,
+    "per_shot_durable": 3.1,
+    "parts": [
+     {
+      "part": "spray",
+      "damage": 3.1,
+      "durable": 3.1,
+      "ap": 5
+     }
+    ],
+    "dps": 25.0,
+    "durable_dps": 25.0,
+    "sustained_dps": 20.0,
+    "damage_per_magazine": 387.4
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "LAS-98 Laser Cannon",
+  "category": "Support",
+  "type": "Energy",
+  "capacity": 12.5,
+  "reload_s": 5.0,
+  "spare": 2,
+  "modes": [
+   {
+    "mode": "beam",
+    "rpm": 60,
+    "capacity": 12.5,
+    "per_shot": 350,
+    "per_shot_durable": 200,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 350,
+      "durable": 200,
+      "ap": 4,
+      "demolition": 20
+     }
+    ],
+    "dps": 350.0,
+    "durable_dps": 200.0,
+    "sustained_dps": 250.0,
+    "damage_per_magazine": 4375.0
+   }
+  ],
+  "capacity_unit": "seconds to overheat",
+  "spare_unit": "heat sinks"
+ },
+ {
+  "name": "LAS-99 Quasar Cannon",
+  "category": "Support",
+  "type": "Energy",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": "unlimited",
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 3.33,
+    "capacity": null,
+    "per_shot": 2150,
+    "per_shot_durable": 2150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 119.3,
+    "durable_dps": 119.3,
+    "sustained_dps": 119.3
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "standard"
+   }
+  ]
+ },
+ {
+  "name": "ARC-3 Arc Thrower",
+  "category": "Support",
+  "type": "Energy",
+  "capacity": null,
+  "reload_s": 0.0,
+  "spare": "unlimited",
+  "modes": [
+   {
+    "mode": "arc",
+    "rpm": 60.0,
+    "capacity": null,
+    "per_shot": 250,
+    "per_shot_durable": 100,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 250,
+      "durable": 100,
+      "ap": 7,
+      "demolition": 20
+     }
+    ],
+    "dps": 250.0,
+    "durable_dps": 100.0,
+    "sustained_dps": 250.0
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "arc"
+   }
+  ]
+ },
+ {
+  "name": "40-K Meltagun",
+  "category": "Support",
+  "type": "Energy",
+  "capacity": 3,
+  "reload_s": 3.75,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "1.4 s beam",
+    "rpm": 25,
+    "capacity": 3.0,
+    "per_shot": 3640.0,
+    "per_shot_durable": 3640.0,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 3640.0,
+      "durable": 3640.0,
+      "ap": 7,
+      "demolition": 30
+     }
+    ],
+    "dps": 1516.7,
+    "durable_dps": 1516.7,
+    "sustained_dps": 997.3,
+    "damage_per_magazine": 10920.0
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "Assumes a 1.0 s charge"
+   }
+  ]
+ },
+ {
+  "name": "LAS-44 Nova",
+  "category": "Support",
+  "type": "Energy",
+  "capacity": null,
+  "reload_s": 0,
+  "spare": "unlimited",
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 11.6,
+    "capacity": null,
+    "per_shot": 880,
+    "per_shot_durable": 880,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 880,
+      "durable": 880,
+      "ap": 5,
+      "demolition": 17
+     }
+    ],
+    "dps": 170.1,
+    "durable_dps": 170.1,
+    "sustained_dps": 170.1
+   }
+  ],
+  "endless": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "rpm"
+    ],
+    "why": "",
+    "mode": "standard"
+   }
+  ]
+ },
+ {
+  "name": "EAT-17 Expendable Anti-Tank",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 1,
+  "reload_s": 35.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 2150,
+    "per_shot_durable": 2150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 21500.0,
+    "durable_dps": 21500.0,
+    "sustained_dps": 61.3,
+    "damage_per_magazine": 2150.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "70 s call-in cooldown brings 2"
+ },
+ {
+  "name": "EAT-411 Leveller",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 1,
+  "reload_s": 140.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 3500,
+    "per_shot_durable": 3500,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 6,
+      "demolition": 40
+     },
+     {
+      "part": "explosion",
+      "damage": 2500,
+      "durable": 2500,
+      "ap": 6,
+      "demolition": 40
+     }
+    ],
+    "dps": 35000.0,
+    "durable_dps": 35000.0,
+    "sustained_dps": 25.0,
+    "damage_per_magazine": 3500.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "Call-in cooldown"
+ },
+ {
+  "name": "EAT-700 Expendable Napalm",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 1,
+  "reload_s": 50.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 1000,
+    "per_shot_durable": 1000,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 500,
+      "durable": 500,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 250,
+      "durable": 250,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "shrapnel",
+      "damage": 200,
+      "durable": 200,
+      "ap": 0,
+      "demolition": 30
+     },
+     {
+      "part": "shrapnel explosion",
+      "damage": 50,
+      "durable": 50,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 10000.0,
+    "durable_dps": 10000.0,
+    "sustained_dps": 20.0,
+    "damage_per_magazine": 1000.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "100 s call-in cooldown brings 2"
+ },
+ {
+  "name": "MLS-4X Commando",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 4,
+  "reload_s": 120.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 240.0,
+    "capacity": 4.0,
+    "per_shot": 1250,
+    "per_shot_durable": 1250,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1100,
+      "durable": 1100,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 5000.0,
+    "durable_dps": 5000.0,
+    "sustained_dps": 41.3,
+    "damage_per_magazine": 5000.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "Call-in cooldown"
+ },
+ {
+  "name": "MGX-42 Bullet Storm",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 300,
+  "reload_s": 35.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1300.0,
+    "capacity": 300.0,
+    "per_shot": 100,
+    "per_shot_durable": 25,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 100,
+      "durable": 25,
+      "ap": 2,
+      "demolition": 10
+     }
+    ],
+    "dps": 2166.7,
+    "durable_dps": 541.7,
+    "sustained_dps": 614.2,
+    "damage_per_magazine": 30000.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "70 s call-in cooldown brings 2"
+ },
+ {
+  "name": "MS-11 Solo Silo",
+  "category": "Support",
+  "type": "Expendable",
+  "capacity": 1,
+  "reload_s": 180.0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 4000,
+    "per_shot_durable": 4000,
+    "parts": [
+     {
+      "part": "impact explosion",
+      "damage": 1500,
+      "durable": 1500,
+      "ap": 9,
+      "demolition": 40
+     },
+     {
+      "part": "explosion",
+      "damage": 2500,
+      "durable": 2500,
+      "ap": 7,
+      "demolition": 40
+     }
+    ],
+    "dps": null,
+    "durable_dps": null,
+    "sustained_dps": 22.2,
+    "damage_per_magazine": 4000.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "Call-in cooldown"
+ },
+ {
+  "name": "AC-8 Autocannon",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 10.0,
+  "reload_s": 4.5,
+  "spare": 50,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 190.0,
+    "capacity": 10.0,
+    "per_shot": 475,
+    "per_shot_durable": 410,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 325,
+      "durable": 260,
+      "ap": 4,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 1504.2,
+    "durable_dps": 1298.3,
+    "sustained_dps": 620.3,
+    "damage_per_magazine": 4750.0
+   },
+   {
+    "mode": "alternate",
+    "rpm": 190.0,
+    "capacity": 10.0,
+    "per_shot": 450,
+    "per_shot_durable": 375,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 150,
+      "durable": 150,
+      "ap": 2,
+      "demolition": 20
+     },
+     {
+      "part": "explosion",
+      "damage": 190,
+      "durable": 190,
+      "ap": 3,
+      "demolition": 20
+     },
+     {
+      "part": "shrapnel",
+      "damage": 110,
+      "durable": 35,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 1425.0,
+    "durable_dps": 1187.5,
+    "sustained_dps": 587.6,
+    "damage_per_magazine": 4500.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "AMW-20 Apex",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 5,
+  "reload_s": 5.0,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 50.0,
+    "capacity": 5.0,
+    "per_shot": 1550,
+    "per_shot_durable": 930,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1550,
+      "durable": 930,
+      "ap": 5,
+      "demolition": 30
+     }
+    ],
+    "dps": 1291.7,
+    "durable_dps": 775.0,
+    "sustained_dps": 704.5,
+    "damage_per_magazine": 7750.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "GR-8 Recoilless Rifle",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1,
+  "reload_s": 6.0,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 3350,
+    "per_shot_durable": 3350,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 3200,
+      "durable": 3200,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 33500.0,
+    "durable_dps": 33500.0,
+    "sustained_dps": 549.2,
+    "damage_per_magazine": 3350.0
+   },
+   {
+    "mode": "alternate",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 1550,
+    "per_shot_durable": 1550,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 750,
+      "durable": 750,
+      "ap": 5,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 800,
+      "durable": 800,
+      "ap": 4,
+      "demolition": 30
+     }
+    ],
+    "dps": 15500.0,
+    "durable_dps": 15500.0,
+    "sustained_dps": 254.1,
+    "damage_per_magazine": 1550.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "RL-77 Airburst Rocket Launcher",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1,
+  "reload_s": 5.0,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600.0,
+    "capacity": 1.0,
+    "per_shot": 1150,
+    "per_shot_durable": 1150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 350,
+      "durable": 350,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 25
+     },
+     {
+      "part": "shrapnel",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 25
+     },
+     {
+      "part": "shrapnel explosion",
+      "damage": 500,
+      "durable": 500,
+      "ap": 3,
+      "demolition": 20
+     }
+    ],
+    "dps": 11500.0,
+    "durable_dps": 11500.0,
+    "sustained_dps": 225.5,
+    "damage_per_magazine": 1150.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot",
+     "sus",
+     "sdur",
+     "mag"
+    ],
+    "why": "Counts one of the 25 bomblets hitting, with its explosion."
+   }
+  ]
+ },
+ {
+  "name": "FAF-14 Spear",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1,
+  "reload_s": 5.0,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 240.0,
+    "capacity": 1.0,
+    "per_shot": 4200,
+    "per_shot_durable": 4200,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 4000,
+      "durable": 4000,
+      "ap": 7,
+      "demolition": 40
+     },
+     {
+      "part": "explosion",
+      "damage": 200,
+      "durable": 200,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 16800.0,
+    "durable_dps": 16800.0,
+    "sustained_dps": 800.0,
+    "damage_per_magazine": 4200.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "StA-X3 W.A.S.P. Launcher",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 7,
+  "reload_s": 4.4,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "burst",
+    "rpm": 500,
+    "capacity": 7.0,
+    "per_shot": 800,
+    "per_shot_durable": 800,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 200,
+      "durable": 200,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 600,
+      "durable": 600,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 6666.7,
+    "durable_dps": 6666.7,
+    "sustained_dps": 1068.7,
+    "damage_per_magazine": 5600.0
+   },
+   {
+    "mode": "artillery",
+    "rpm": 500,
+    "capacity": 1,
+    "per_shot": 6220,
+    "per_shot_durable": 6202,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 20,
+      "durable": 2,
+      "ap": 0,
+      "demolition": 10
+     },
+     {
+      "part": "explosion",
+      "damage": 600,
+      "durable": 600,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "missiles",
+      "damage": 1400,
+      "durable": 1400,
+      "ap": 6,
+      "count": 7,
+      "demolition": 30
+     },
+     {
+      "part": "explosions",
+      "damage": 4200,
+      "durable": 4200,
+      "ap": 3,
+      "count": 7,
+      "demolition": 30
+     }
+    ],
+    "dps": 51833.3,
+    "durable_dps": 51683.3,
+    "sustained_dps": 1376.1,
+    "damage_per_magazine": 6220
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot",
+     "sus",
+     "sdur",
+     "mag"
+    ],
+    "why": "Assumes all 7 released missiles hit the same target.",
+    "mode": "artillery"
+   },
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": ""
+   }
+  ]
+ },
+ {
+  "name": "B/MD C4 Pack",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1.0,
+  "reload_s": 1.0,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "one charge",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 2000,
+    "per_shot_durable": 2000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 7,
+      "demolition": 40
+     }
+    ],
+    "dps": null,
+    "durable_dps": null,
+    "sustained_dps": 2000.0,
+    "damage_per_magazine": 2000.0,
+    "reload_s": 1.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "M-1000 Maxigun",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1000,
+  "reload_s": 0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 1500.0,
+    "capacity": 1000.0,
+    "per_shot": 80,
+    "per_shot_durable": 18,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 80,
+      "durable": 18,
+      "ap": 3,
+      "demolition": 10
+     }
+    ],
+    "dps": 2000.0,
+    "durable_dps": 450.0,
+    "sustained_dps": 2000.0,
+    "damage_per_magazine": 80000.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "GL-28 Belt-Fed Grenade Launcher",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 120,
+  "reload_s": 0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "160 rpm",
+    "rpm": 160.0,
+    "capacity": 120.0,
+    "per_shot": 150,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 4,
+      "demolition": 30
+     }
+    ],
+    "dps": 400.0,
+    "durable_dps": 400.0,
+    "sustained_dps": 400.0,
+    "damage_per_magazine": 18000.0
+   },
+   {
+    "mode": "240 rpm",
+    "rpm": 240.0,
+    "capacity": 120.0,
+    "per_shot": 150,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 4,
+      "demolition": 30
+     }
+    ],
+    "dps": 600.0,
+    "durable_dps": 600.0,
+    "sustained_dps": 600.0,
+    "damage_per_magazine": 18000.0
+   },
+   {
+    "mode": "320 rpm",
+    "rpm": 320.0,
+    "capacity": 120.0,
+    "per_shot": 150,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 4,
+      "demolition": 30
+     }
+    ],
+    "dps": 800.0,
+    "durable_dps": 800.0,
+    "sustained_dps": 800.0,
+    "damage_per_magazine": 18000.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ },
+ {
+  "name": "B/FLAM-80 Cremator",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 500,
+  "reload_s": 0,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "spray",
+    "rpm": 481,
+    "capacity": 500,
+    "per_shot": 28.07,
+    "per_shot_durable": 28.07,
+    "parts": [
+     {
+      "part": "spray",
+      "damage": 28.07,
+      "durable": 28.07,
+      "ap": 4
+     }
+    ],
+    "dps": 225.0,
+    "durable_dps": 225.0,
+    "sustained_dps": 225.0,
+    "damage_per_magazine": 14033.3
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null
+ }
+]

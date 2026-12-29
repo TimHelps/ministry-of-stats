@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weapons · Ministry of Stats</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2c14e'/%3E%3Cpath fill='%2314171a' d='M16 3.5l2 4.6 5 .4-3.8 3.3 1.2 4.9L16 14.1l-4.4 2.6 1.2-4.9L9 8.5l5-.4z'/%3E%3Cpath fill='none' stroke='%2314171a' stroke-width='3.4' d='M6 17l10 5.5L26 17M6 23l10 5.5L26 23'/%3E%3C/svg%3E">
+<style>
+:root { color-scheme: light dark;
+  --bg: light-dark(#f6f7f8, #14171a); --panel: light-dark(#fff, #1c2024); --line: light-dark(#dde1e5, #30363c);
+  --text: light-dark(#1b2025, #e6e9ec); --dim: light-dark(#5b6570, #9aa4ae); --accent: light-dark(#8a5a00, #f2c14e); --hover: light-dark(#eef1f4, #252b30); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column; }
+header { display: flex; align-items: stretch; gap: 24px; padding: 0 20px; border-bottom: 1px solid var(--line); }
+h1 { display: flex; align-items: center; gap: 8px; font-size: 18px; margin: 0; padding: 10px 0; }
+h1 img { width: 24px; height: 24px; }
+nav { display: flex; gap: 4px; }
+nav a { display: flex; align-items: center; padding: 0 12px; color: var(--dim); font-weight: 600; text-decoration: none; border-bottom: 2px solid transparent; }
+nav a[aria-current] { color: var(--accent); border-bottom-color: var(--accent); }
+section { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.filters { padding: 12px 20px; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.filters label { color: var(--dim); }
+input, select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 5px 8px; margin-left: 4px; }
+input[type=search] { width: 220px; }
+#count { color: var(--dim); margin-left: auto; }
+main { flex: 1; overflow: auto; border-top: 1px solid var(--line); background: var(--panel); }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { padding: 6px 12px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+th.l, td.l { text-align: left; }
+#t > thead th { position: sticky; top: 0; background: var(--bg); padding: 0; z-index: 1; }
+#t > thead button { all: unset; box-sizing: border-box; width: 100%; padding: 8px 12px; cursor: pointer; font-weight: 600; color: var(--dim); }
+#t > thead [aria-sort] button { color: var(--accent); }
+#t > thead [aria-sort=descending] button::after { content: " ▼"; font-size: 10px; }
+#t > thead [aria-sort=ascending] button::after { content: " ▲"; font-size: 10px; }
+button:focus-visible { outline: 2px solid var(--accent) !important; outline-offset: -2px; }
+tr.row:hover { background: var(--hover); }
+.name { font-weight: 600; }
+.mode { color: var(--dim); margin-left: 8px; }
+.none { color: var(--dim); }
+.q { display: inline-block; margin-left: 5px; width: 14px; height: 14px; line-height: 14px; border-radius: 50%; border: 1px solid var(--accent);
+  color: var(--accent); font-size: 10px; font-weight: 700; text-align: center; cursor: help; }
+.boom { margin-right: 6px; font-size: 11px; cursor: help; }
+.bd { text-decoration: underline dashed var(--dim); text-underline-offset: 3px; cursor: help; }
+#tip { position: fixed; z-index: 2; max-width: 320px; padding: 8px 10px; background: var(--bg); color: var(--text); border: 1px solid var(--accent);
+  border-radius: 6px; box-shadow: 0 4px 14px rgb(0 0 0 / .3); font-size: 13px; white-space: pre-line; pointer-events: none; }
+#msg { padding: 24px 20px; }
+footer { padding: 8px 20px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12px; }
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1><img id="logo" alt="">Ministry of Stats</h1>
+  <nav aria-label="Sections"><a aria-current="page">Weapons</a></nav>
+</header>
+<section id="weapons">
+  <div class="filters">
+    <label>Search<input type="search" id="q"></label>
+    <label>Slot<select id="cat"><option value="">All</option></select></label>
+    <label>Type<select id="type"><option value="">All</option></select></label>
+    <label title="Shows weapons where at least one part of the attack reaches this armor penetration">Armor penetration
+      <select id="ap"><option value="">Any</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option><option value="5">5 or more</option><option value="6">6 or more</option><option value="7">7 or more</option></select></label>
+    <label title="Untick to hide stratagems that come with a backpack"><input type="checkbox" id="bp" checked> Backpack</label>
+    <label title="Damage is full if AP is above the armor value, 65% if equal, none if below. Weapons that do no damage are hidden.">Target armor
+      <select id="armor"><option value="">Ignore (full damage)</option></select></label>
+    <span id="count" role="status"></span>
+  </div>
+<main><table id="t"><thead><tr></tr></thead><tbody></tbody></table><div id="msg">Loading…</div></main>
+</section>
+<footer>Thanks to the <a href="https://helldivers.wiki.gg">Helldivers Wiki</a>. Unofficial fan site, not affiliated with Arrowhead Game Studios or Sony Interactive Entertainment.</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script>
+"use strict";
+document.getElementById("logo").src = document.querySelector("link[rel=icon]").href;
+const COLS = [
+  // key, heading, value used for sorting, tooltip
+  ["name", "Weapon", r => r.w.name],
+  ["cat", "Slot", r => r.w.category],
+  ["type", "Type", r => r.w.type],
+  ["ap", "AP", r => r.aps[0], "Armor penetration of each part, in the order they hit; sorts by the highest"],
+  ["shot", "Damage", r => r.m.per_shot, "Damage per trigger pull: all pellets, plus explosion"],
+  ["durshot", "Durable damage", r => r.m.per_shot_durable, "Damage per trigger pull against durable body parts"],
+  ["sus", "Sustained", r => r.m.sustained_dps, "DPS including reload time"],
+  ["sdur", "Sustained durable", r => r.m.sustained_durable_dps, "Durable DPS including reload time"],
+  ["rpm", "RPM", r => r.m.rpm],
+  ["cap", "Capacity", r => r.w.endless ? Infinity : r.m.capacity, "Rounds, or shots / seconds until overheating"],
+  ["rel", "Reload", r => reloadOf(r.w, r.m), "Seconds"],
+  ["spare", "Spare mags", r => spareOf(r.w, r.m) === "unlimited" ? Infinity : spareOf(r.w, r.m), "The most you can carry. rds = loose rounds"],
+];
+const reloadOf = (w, m) => m && "reload_s" in m ? m.reload_s : w.reload_s; // underbarrels reload on their own
+const spareOf = (w, m) => m && "spare" in m ? m.spare : w.spare; // underbarrels carry their own
+const TEXT = new Set(["name", "cat", "type"]);
+const ARMOR = ["Unarmored", "Very light", "Light", "Medium", "Heavy", "Tank I", "Tank II", "Tank III", "Tank IV", "Tank V", "Tank VI"];
+const $ = id => document.getElementById(id);
+const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", bp: "", sort: "sus", dir: "desc" }, Object.fromEntries(new URLSearchParams(location.search)));
+if (!COLS.some(c => c[0] === state.sort)) state.sort = "sus";
+let rows = [];
+
+function el(tag, text, cls) {
+  const e = document.createElement(tag);
+  if (text != null) e.textContent = text;
+  if (cls) e.className = cls;
+  return e;
+}
+const fmt = v => v == null ? "–" : v === Infinity ? "∞" : v.toLocaleString("en-US", { maximumFractionDigits: Math.abs(v) < 100 ? 2 : 0 });
+
+const plain = s => s.toLowerCase().replace(/[^a-z0-9]/g, ""); // so "wasp" finds "W.A.S.P."
+
+// Parts that do some damage through the chosen armor: all of them when none is chosen.
+const landing = r => (r.m.parts || []).filter(p => through(p.ap, state.armor));
+// Share of a part's damage that gets through the chosen armor.
+const through = (ap, armor) => armor === "" || ap > +armor ? 1 : ap === +armor ? 0.65 : 0;
+const total = (parts, key, armor) => parts.some(p => p[key] == null) ? null
+  : parts.reduce((n, p) => n + p[key] * through(p.ap, armor), 0);
+const round1 = v => Number.isFinite(v) ? Math.round(v * 10) / 10 : null; // missing inputs stay blank
+
+// The mode's figures against the chosen armor, or null if it cannot hurt it.
+function against(w, m, armor) {
+  const dmg = total(m.parts, "damage", armor), dur = total(m.parts, "durable", armor);
+  if (armor !== "" && !dmg) return null;
+  const share = m.per_shot ? dmg / m.per_shot : 0; // share of the unarmored per-shot damage
+  const out = { ...m, per_shot: round1(dmg), per_shot_durable: round1(dur ?? NaN), dps: round1(m.dps * share), durable_dps: round1(m.dps == null || dur == null ? NaN : m.dps * dur / m.per_shot) };
+  if (m.sustained_dps != null) {
+    // Seconds per magazine, recovered from the unrounded inputs.
+    const endless = w.endless, mix = m.magazine;
+    const sum = key => mix ? mix.reduce((n, t) => n + t.rounds * total(t.parts, key, armor), 0) : total(m.parts, key, armor) * m.capacity;
+    const seconds = endless ? null : (m.rpm ? m.capacity * 60 / m.rpm : 0) + reloadOf(w, m);
+    out.damage_per_magazine = endless ? (m.damage_per_magazine == null ? undefined : round1(m.damage_per_magazine * share)) : round1(sum("damage"));
+    out.sustained_dps = endless ? out.dps : round1(sum("damage") / seconds);
+    out.sustained_durable_dps = dur == null ? null : endless ? out.durable_dps : round1(sum("durable") / seconds);
+  }
+  return out;
+}
+
+// Why a figure in this column is doubtful, if it is.
+function doubts(r, key) {
+  const out = (r.w.uncertain || []).filter(u => u.columns.includes(key) && (!u.mode || u.mode === r.m.mode)).map(u => u.why);
+  return out;
+}
+
+// What a combined figure is made of, or "" when it comes from one plain source.
+function breakdown(r, key) {
+  const parts = r.m.parts || [];
+  if (key === "ap") return new Set(landing(r).map(p => p.ap)).size > 1 ? landing(r).map(p => `${p.part} ${p.ap}`).join(", ") : "";
+  if (key === "rel") return "reload_s" in r.m ? "" : r.w.reload_note || "";
+  const field = { shot: "damage", durshot: "durable" }[key];
+  if (!field) return "";
+  const got = parts.map(p => ({ name: p.part, n: p.count || 1, v: (p[field] || 0) * through(p.ap, state.armor) })).filter(x => x.v > 0);
+  const amount = x => x.n > 1 ? `${x.n} × ${fmt(round1(x.v / x.n))}` : fmt(round1(x.v));
+  if (got.length === 1) return got[0].n > 1 ? amount(got[0]) : "";
+  return got.map(x => `${x.name === "shrapnel" && x.n === 1 ? "1 " : ""}${x.name} ${amount(x)}`).join(", ");
+}
+
+// Demolition force needed to close a spawner: 20 from an explosion inside its opening, 40 from any hit outside.
+// Armor and damage play no part. Warp ships and bulk fabricators need 50 from outside, more than any weapon here has.
+function spawners(r) {
+  const parts = r.m.parts || [];
+  if (parts.some(p => p.demolition >= 40))
+    return "Closes spawners, even from outside bug holes (Bile Titan holes too) and fabricators. Warp ships need an explosion through the door";
+  if (parts.some(p => p.demolition >= 20 && /explosion|charge/.test(p.part)))
+    return "Closes spawners if the explosion goes into the bug hole, fabricator vent or warp ship door";
+  return "";
+}
+
+function cell(r, column) {
+  const td = plainCell(r, column), notes = doubts(r, column[0]), why = notes.filter(Boolean).join("\n");
+  const made = breakdown(r, column[0]);
+  if (made) {
+    const value = el("span", td.textContent, "bd");
+    value.dataset.why = made;
+    value.tabIndex = 0;
+    td.textContent = "";
+    td.append(value);
+  }
+  const closes = column[0] === "shot" ? spawners(r) : "";
+  if (closes) {
+    const icon = el("span", "💥", "boom");
+    icon.dataset.why = closes;
+    icon.tabIndex = 0;
+    icon.setAttribute("aria-label", closes);
+    td.prepend(icon);
+  }
+  if (notes.length) {
+    const mark = el("span", "?", "q");
+    mark.dataset.why = why || "Estimate";
+    mark.tabIndex = 0;
+    mark.setAttribute("aria-label", why || "Estimate");
+    td.append(mark);
+  }
+  return td;
+}
+
+function plainCell(r, [key, , get]) {
+  if (key === "name") {
+    const td = el("td", null, "l"), name = el("span", r.w.name, "name");
+    td.append(name);
+    if (r.m.mode && r.m.mode !== "standard") td.append(el("span", r.m.mode, "mode"));
+    return td;
+  }
+  const v = get(r);
+  let s = TEXT.has(key) ? v : key === "ap" ? [...new Set(landing(r).map(p => p.ap))].join(" / ") || "–" : fmt(v);
+  if (key === "cap" && v != null && v !== Infinity && r.w.capacity_unit?.startsWith("seconds")) s += " s";
+  if (key === "rel" && v != null) s += " s";
+  const unit = key === "spare" && ("spare" in r.m ? r.m.spare_unit : r.w.spare_unit);
+  if (unit === "rounds" && v !== Infinity) s += " rds";
+  const td = el("td", s, TEXT.has(key) ? "l" : s === "–" ? "none" : "");
+  if (key === "cap" && r.w.capacity_unit) td.title = r.w.capacity_unit;
+  if (unit) td.title = unit === "rounds" ? "spare rounds" : unit;
+  return td;
+}
+
+function render() {
+  const col = COLS.find(c => c[0] === state.sort), sign = state.dir === "asc" ? 1 : -1, words = state.q.split(/\s+/).map(plain).filter(Boolean);
+  const shown = rows.filter(r => words.every(x => r.text.includes(x)) && (!state.cat || r.w.category === state.cat)
+    && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap))
+    .flatMap(r => { const m = against(r.w, r.m, state.armor); return m ? [{ ...r, m }] : []; });
+  shown.sort((a, b) => {
+    const x = col[2](a), y = col[2](b);
+    if (x == null || y == null) return (x == null) - (y == null); // blanks always last
+    return x === y ? 0 : sign * (typeof x === "string" ? x.localeCompare(y) : x < y ? -1 : 1);
+  });
+  document.querySelectorAll("#t > thead th").forEach(th => th.dataset.k === state.sort
+    ? th.setAttribute("aria-sort", state.dir === "asc" ? "ascending" : "descending") : th.removeAttribute("aria-sort"));
+  const body = document.createDocumentFragment();
+  for (const r of shown) {
+    const tr = el("tr", null, "row");
+    COLS.forEach(c => tr.append(cell(r, c)));
+    body.append(tr);
+  }
+  document.querySelector("#t > tbody").replaceChildren(body);
+  $("count").textContent = `${new Set(shown.map(r => r.w)).size} weapons, ${shown.length} rows`;
+  $("msg").textContent = shown.length ? "" : "No weapons match these filters.";
+  $("msg").hidden = shown.length > 0;
+  const url = new URLSearchParams(Object.entries(state).filter(([k, v]) => v && !(k === "sort" && v === "sus") && !(k === "dir" && v === "desc")));
+  history.replaceState(null, "", url.size ? "?" + url : location.pathname);
+}
+
+function start(weapons) {
+  rows = weapons.flatMap(w => (w.modes.length ? w.modes : [{}]).map((m, i) => ({
+    w, m, text: plain(`${w.name} ${m.mode || ""}`), aps: [...new Set((m.parts || []).map(p => p.ap))].sort((a, b) => b - a) })));
+  for (const [id, key] of [["cat", "category"], ["type", "type"]])
+    for (const v of [...new Set(weapons.map(w => w[key]))].sort()) $(id).append(new Option(v, v));
+  const head = document.querySelector("#t > thead tr");
+  for (const [key, label, , tip] of COLS) {
+    const th = el("th", null, TEXT.has(key) ? "l" : ""), b = el("button", label);
+    th.dataset.k = key;
+    if (tip) th.title = tip;
+    b.onclick = () => {
+      state.dir = state.sort === key ? (state.dir === "asc" ? "desc" : "asc") : TEXT.has(key) ? "asc" : "desc";
+      state.sort = key;
+      render();
+    };
+    th.append(b);
+    head.append(th);
+  }
+  ARMOR.forEach((label, i) => $("armor").append(new Option(`${i} - ${label}`, i)));
+  for (const id of ["q", "cat", "type", "ap", "armor"]) {
+    $(id).value = state[id];
+    $(id).oninput = () => { state[id] = $(id).value; render(); };
+  }
+  $("bp").checked = state.bp !== "no";
+  $("bp").onchange = () => { state.bp = $("bp").checked ? "" : "no"; render(); };
+  render();
+}
+
+// Own popup for the "?" marks: built-in tooltips are slow to appear and ignore clicks and keyboard focus.
+function showTip(e) {
+  const mark = e.target.closest?.(".q, .bd, .boom"), tip = $("tip");
+  tip.hidden = !mark;
+  if (!mark) return;
+  tip.textContent = mark.dataset.why;
+  const at = mark.getBoundingClientRect(), below = at.bottom + 6;
+  tip.style.left = Math.max(8, Math.min(at.left, innerWidth - tip.offsetWidth - 8)) + "px";
+  tip.style.top = (below + tip.offsetHeight > innerHeight ? at.top - tip.offsetHeight - 6 : below) + "px";
+}
+for (const type of ["mouseover", "focusin", "click"]) document.addEventListener(type, showTip);
+document.addEventListener("focusout", () => $("tip").hidden = true);
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("tip").hidden = true; });
+document.addEventListener("scroll", () => $("tip").hidden = true, true);
+
+fetch("weapons.json").then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); }).then(start)
+  .catch(e => { $("msg").hidden = false; $("msg").textContent = `Could not load the weapon data (${e.message}). Try refreshing.`; });
+</script>
+</body>
+</html>
