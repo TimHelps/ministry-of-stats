@@ -110,7 +110,7 @@ const BP_COLS = [
   ["shot", "Damage", r => r.m.per_shot, "Damage per shot to the chosen part"],
   ["fatal", "Fatal", r => r.m.kills ? "Yes" : "No", "Whether the enemy dies after that many shots"],
   ["shots", "Shots", r => r.m.shots, "Shots until the part is destroyed, or the enemy dies if sooner"],
-  ["secs", "Seconds", r => r.m.secs, "Time to fire those shots, with the reloads needed on the way"],
+  ["secs", "Seconds", r => r.m.secs, "Time from pulling the trigger to the last hit, with any charging and reloads"],
 ];
 let enemies = [];
 const reloadOf = (w, m) => m && "reload_s" in m ? m.reload_s : w.reload_s; // underbarrels reload on their own
@@ -201,7 +201,11 @@ function against_part(w, m, part, body) {
   const spare = spareOf(w, m), rounds = (w.spare_unit === "rounds" || m.spare_unit === "rounds");
   const carried = w.reload_note || typeof spare !== "number" ? Infinity : !m.capacity ? spare : rounds ? m.capacity + spare : m.capacity * (1 + spare);
   let short = shots > carried;
-  let secs = short || !m.rpm || (reloads > 0 && reload == null) ? null : shots * 60 / m.rpm + Math.max(0, reloads) * (reload || 0);
+  // Only the gaps between shots count, so one shot takes no time unless it has to charge. A beam's "shot" is a
+  // second of firing, so each of those counts.
+  const beam = w.capacity_unit === "seconds to overheat" && m.rpm === 60, gaps = beam ? shots : shots - 1;
+  let secs = short || (gaps > 0 && !m.rpm) || (reloads > 0 && reload == null) ? null
+    : (m.charge_s || 0) + (gaps > 0 ? gaps * 60 / m.rpm : 0) + Math.max(0, reloads) * (reload || 0);
   if (m === overheat || m.mode === "overheat blast") { // each blast takes a full heat sink of beam first
     const heat = w.modes.find(x => x.mode === "beam").capacity;
     short = typeof w.spare === "number" && shots > 1 + w.spare;

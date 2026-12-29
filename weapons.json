@@ -1879,6 +1879,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 1.0,
     "dps": 500.0,
     "durable_dps": 400.0,
     "sustained_dps": 428.6,
@@ -1932,6 +1933,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 0.5,
     "dps": 775.8,
     "durable_dps": 498.8,
     "sustained_dps": 466.0,
@@ -3326,6 +3328,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 0.75,
     "dps": 500.0,
     "durable_dps": 400.0,
     "sustained_dps": 382.2,
@@ -3998,6 +4001,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 0.5,
     "dps": 330.0,
     "durable_dps": 123.8,
     "sustained_dps": 195.6,
@@ -4018,6 +4022,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 3.0,
     "dps": 500.0,
     "durable_dps": 187.5,
     "sustained_dps": 352.9,
@@ -4141,6 +4146,7 @@
       "demolition": 10
      }
     ],
+    "charge_s": 1.0,
     "dps": 900.0,
     "durable_dps": 700.0,
     "sustained_dps": 331.3,
@@ -4168,6 +4174,7 @@
       "demolition": 30
      }
     ],
+    "charge_s": 2.5,
     "dps": 640.0,
     "durable_dps": 480.0,
     "sustained_dps": 379.4,
@@ -4423,6 +4430,7 @@
       "demolition": 30
      }
     ],
+    "charge_s": 3.0,
     "dps": 119.3,
     "durable_dps": 119.3,
     "sustained_dps": 119.3
@@ -4463,6 +4471,7 @@
       "demolition": 20
      }
     ],
+    "charge_s": 1.0,
     "dps": 250.0,
     "durable_dps": 100.0,
     "sustained_dps": 250.0
@@ -4503,6 +4512,7 @@
       "demolition": 30
      }
     ],
+    "charge_s": 2.4,
     "dps": 1516.7,
     "durable_dps": 1516.7,
     "sustained_dps": 997.3,
@@ -4542,6 +4552,7 @@
       "demolition": 17
      }
     ],
+    "charge_s": 1.6,
     "dps": 170.1,
     "durable_dps": 170.1,
     "sustained_dps": 170.1
