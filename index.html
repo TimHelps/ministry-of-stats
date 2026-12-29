@@ -248,6 +248,7 @@ function breakdown(r, key) {
   const parts = r.m.parts || [];
   if (key === "ap") return new Set(landing(r).map(p => p.ap)).size > 1 ? landing(r).map(p => `${p.part} ${p.ap}`).join(", ") : "";
   if (key === "rel") return "reload_s" in r.m ? "" : r.w.reload_note || "";
+  if (key === "shots" && r.m.short) return `Needs ${fmt(r.m.shots)}${isBeam(r.w, r.m) ? " s of firing" : ""}, more than you carry`;
   if (key !== "shot") return "";
   if (breaking) {
     const said = [["direct", r.m.direct], ["explosion", r.m.blast], ["explosion to main", r.m.redirected]].filter(x => x[1] > 0);
@@ -317,7 +318,7 @@ function plainCell(r, [key, , get]) {
   if (key === "cap" && v != null && v !== Infinity && r.w.capacity_unit?.startsWith("seconds")) s += " s";
   if ((key === "rel" || key === "secs") && v != null) s += " s";
   if (key === "shots" && isBeam(r.w, r.m)) s += " s"; // a beam's shots are seconds of firing
-  if (key === "secs" && r.m.short) s = "out of ammo";
+  if ((key === "shots" || key === "secs") && r.m.short) s = "out of ammo";
   const unit = key === "spare" && ("spare" in r.m ? r.m.spare_unit : r.w.spare_unit);
   if (unit === "rounds" && v !== Infinity) s += " rds";
   const td = el("td", s, TEXT.has(key) ? "l" : s === "–" ? "none" : "");
