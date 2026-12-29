@@ -71,7 +71,7 @@ footer a { color: inherit; }
     <label title="How durable the body part is. Each hit does a blend: 0% is all normal damage, 100% all durable damage.">Target durable %
       <input type="number" id="durable" min="0" max="100" step="1" placeholder="0"></label>
       <label title="Shows weapons with at least this much demolition force in some part of the attack. Armor plays no part.">Demolition threshold
-        <select id="demo"><option value="">Any</option><option value="10">10</option><option value="20">20 - spawners from inside, if explosive</option><option value="30">30</option><option value="40">40 - bug holes and fabricators from outside</option><option value="50">50 - warp ships, stratagem jammers</option><option value="60">60 - gunship facilities, orbital cannons</option></select></label>
+        <select id="demo"><option value="">Any</option><option value="10">10</option><option value="20">20 - spawners from inside</option><option value="30">30</option><option value="40">40 - bug holes and fabricators from outside</option><option value="50">50 - warp ships, stratagem jammers</option><option value="60">60 - gunship facilities, orbital cannons</option></select></label>
     </div>
   </div>
 <main><table id="t"><thead><tr></tr></thead><tbody></tbody></table><div id="msg">Loading…</div></main>
@@ -171,6 +171,9 @@ function spawners(r) {
   return null;
 }
 
+// Whether the row meets the demolition filter. At 20 it asks about spawners, so only an explosion counts below 40.
+const reaches = (r, need) => need === 20 ? !!spawners(r) : (r.m.parts || []).some(p => p.demolition >= need);
+
 function cell(r, column) {
   const td = plainCell(r, column), notes = doubts(r, column[0]), why = notes.filter(Boolean).join("\n");
   const made = breakdown(r, column[0]);
@@ -222,7 +225,7 @@ function render() {
   const col = COLS.find(c => c[0] === state.sort), sign = state.dir === "asc" ? 1 : -1, words = state.q.split(/\s+/).map(plain).filter(Boolean);
   const shown = rows.filter(r => words.every(x => r.text.includes(x)) && (!state.cat || r.w.category === state.cat)
     && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap)
-    && (!state.demo || (r.m.parts || []).some(p => p.demolition >= +state.demo)))
+    && (!state.demo || reaches(r, +state.demo)))
     .flatMap(r => { const m = against(r.w, r.m, state.armor, Math.min(100, Math.max(0, Math.round(+state.durable || 0))) / 100); return m ? [{ ...r, m }] : []; });
   shown.sort((a, b) => {
     const x = col[2](a), y = col[2](b);
