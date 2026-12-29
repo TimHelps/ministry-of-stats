@@ -5351,5 +5351,913 @@
   ],
   "backpack": true,
   "spare_unit": null
+ },
+ {
+  "name": "G-6 Frag",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 610,
+    "per_shot_durable": 535,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 500,
+      "durable": 500,
+      "ap": 3,
+      "demolition": 20
+     },
+     {
+      "part": "shrapnel",
+      "damage": 110,
+      "durable": 35,
+      "ap": 3,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-7 Pineapple",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 700,
+    "per_shot_durable": 700,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "shrapnel",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 30
+     },
+     {
+      "part": "shrapnel explosion",
+      "damage": 100,
+      "durable": 100,
+      "ap": 3,
+      "demolition": 20
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Counts one of the 18 bomblets hitting, with its explosion."
+   }
+  ]
+ },
+ {
+  "name": "G-8 Immolation",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 20,
+    "per_shot_durable": 20,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 20,
+      "durable": 20,
+      "ap": 0,
+      "demolition": 0
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "G-10 Incendiary",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 300,
+    "per_shot_durable": 300,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 300,
+      "durable": 300,
+      "ap": 3,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "G-12 High Explosive",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 800,
+    "per_shot_durable": 800,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 800,
+      "durable": 800,
+      "ap": 4,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-13 Incendiary Impact",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 150,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "G-16 Impact",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 400,
+    "per_shot_durable": 400,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 400,
+      "durable": 400,
+      "ap": 4,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-4 Gas",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 3,
+    "per_shot_durable": 3,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 3,
+      "durable": 3,
+      "ap": 6,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "G-31 Arc",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 100,
+    "per_shot_durable": 70,
+    "parts": [
+     {
+      "part": "arc",
+      "damage": 100,
+      "durable": 70,
+      "ap": 4,
+      "demolition": 20
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Counts one arc hit, no chaining"
+   }
+  ]
+ },
+ {
+  "name": "G-48 Giga Grenade",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 2,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 2000,
+    "per_shot_durable": 2000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 5,
+      "demolition": 40
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-50 Seeker",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 500,
+    "per_shot_durable": 500,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 500,
+      "durable": 500,
+      "ap": 4,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-60 Anti-Tank Seeker",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 1800,
+    "per_shot_durable": 1800,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 1800,
+      "durable": 1800,
+      "ap": 5,
+      "demolition": 40
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G-123 Thermite",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 3,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 2000,
+    "per_shot_durable": 2000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 7,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "G-142 Pyrotech",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 6,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 50,
+    "per_shot_durable": 50,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 50,
+      "durable": 50,
+      "ap": 3,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Damage over time is not counted."
+   }
+  ]
+ },
+ {
+  "name": "TED-63 Dynamite",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 1000,
+    "per_shot_durable": 1000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 4,
+      "demolition": 40
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "BE-3 Hive",
+  "category": "Throwable",
+  "type": "Grenade",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 3400,
+    "per_shot_durable": 3400,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 100,
+      "durable": 100,
+      "ap": 0,
+      "demolition": 10
+     },
+     {
+      "part": "missiles",
+      "damage": 900,
+      "durable": 900,
+      "ap": 4,
+      "count": 6,
+      "demolition": 30
+     },
+     {
+      "part": "missile explosions",
+      "damage": 2400,
+      "durable": 2400,
+      "ap": 3,
+      "count": 6,
+      "demolition": 30
+     }
+    ]
+   }
+  ],
+  "spare_unit": null,
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot"
+    ],
+    "why": "Assumes all 6 missiles hit the same target."
+   }
+  ]
+ },
+ {
+  "name": "G-11 Caltrops",
+  "category": "Throwable",
+  "type": "Mine",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 5,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 50,
+    "per_shot_durable": 10,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 50,
+      "durable": 10,
+      "ap": 3,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "G/40-K Melta Mine",
+  "category": "Throwable",
+  "type": "Mine",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 3200,
+    "per_shot_durable": 3200,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 2000,
+      "durable": 2000,
+      "ap": 7,
+      "demolition": 40
+     },
+     {
+      "part": "heat column",
+      "damage": 1200,
+      "durable": 1200,
+      "ap": 7,
+      "count": 2,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "TM-1 Lure Mine",
+  "category": "Throwable",
+  "type": "Mine",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 4,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 1110,
+    "per_shot_durable": 1035,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 5,
+      "demolition": 30
+     },
+     {
+      "part": "shrapnel",
+      "damage": 110,
+      "durable": 35,
+      "ap": 3,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "K-2 Throwing Knife",
+  "category": "Throwable",
+  "type": "Throwing Knife",
+  "capacity": null,
+  "reload_s": null,
+  "spare": 20,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 300,
+    "per_shot_durable": 150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 300,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "spare_unit": null
+ },
+ {
+  "name": "CE-96 Lasgun",
+  "category": "Primary",
+  "type": "Energy",
+  "capacity": 55,
+  "reload_s": 10.0,
+  "spare": "unlimited",
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 800,
+    "capacity": 55.0,
+    "per_shot": 40,
+    "per_shot_durable": 10,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 40,
+      "durable": 10,
+      "ap": 4,
+      "demolition": 10
+     }
+    ],
+    "dps": 533.3,
+    "durable_dps": 133.3,
+    "sustained_dps": 155.8,
+    "damage_per_magazine": 2200.0
+   }
+  ],
+  "capacity_unit": "shots to overheat",
+  "spare_unit": null,
+  "reload_note": "Cooling after overheating; there are no heat sinks to swap"
+ },
+ {
+  "name": "CQC-63 Crysknife",
+  "category": "Secondary",
+  "type": "Melee",
+  "capacity": null,
+  "reload_s": 0,
+  "spare": null,
+  "modes": [
+   {
+    "mode": "melee",
+    "rpm": null,
+    "capacity": null,
+    "per_shot": 188,
+    "per_shot_durable": 98,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 188,
+      "durable": 98,
+      "ap": 3,
+      "demolition": 10
+     }
+    ]
+   }
+  ],
+  "endless": true,
+  "spare_unit": null
+ },
+ {
+  "name": "DI-2 Shield Piercer",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 3,
+  "reload_s": 2.7,
+  "spare": 12,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 100,
+    "capacity": 3.0,
+    "per_shot": 1150,
+    "per_shot_durable": 1150,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1000,
+      "durable": 1000,
+      "ap": 6,
+      "demolition": 30
+     },
+     {
+      "part": "explosion",
+      "damage": 150,
+      "durable": 150,
+      "ap": 3,
+      "demolition": 30
+     }
+    ],
+    "dps": 1916.7,
+    "durable_dps": 1916.7,
+    "sustained_dps": 766.7,
+    "damage_per_magazine": 3450.0
+   }
+  ],
+  "spare_unit": "rounds"
+ },
+ {
+  "name": "SG-88 Break-Action Shotgun",
+  "category": "Support",
+  "type": "Shotgun",
+  "capacity": 2,
+  "reload_s": 2.4,
+  "spare": 40,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": 600,
+    "capacity": 2.0,
+    "per_shot": 585,
+    "per_shot_durable": 117,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 585,
+      "durable": 117,
+      "ap": 2,
+      "count": 9,
+      "demolition": 10
+     }
+    ],
+    "dps": 5850.0,
+    "durable_dps": 1170.0,
+    "sustained_dps": 450.0,
+    "damage_per_magazine": 1170.0
+   },
+   {
+    "mode": "both barrels",
+    "rpm": 600,
+    "capacity": 1,
+    "per_shot": 1170,
+    "per_shot_durable": 234,
+    "parts": [
+     {
+      "part": "direct",
+      "damage": 1170,
+      "durable": 234,
+      "ap": 2,
+      "count": 18,
+      "demolition": 10
+     }
+    ],
+    "dps": 11700.0,
+    "durable_dps": 2340.0,
+    "sustained_dps": 468.0,
+    "damage_per_magazine": 1170
+   }
+  ],
+  "spare_unit": "rounds",
+  "uncertain": [
+   {
+    "columns": [
+     "rel"
+    ],
+    "why": "Sources disagree, from 1.55 s to 2.4 s."
+   }
+  ]
+ },
+ {
+  "name": "BOM-30 Stone Burner",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1,
+  "reload_s": 300,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 10000,
+    "per_shot_durable": 10000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 10000,
+      "durable": 10000,
+      "ap": 10,
+      "demolition": 60
+     }
+    ],
+    "dps": null,
+    "durable_dps": null,
+    "sustained_dps": 33.3,
+    "damage_per_magazine": 10000.0
+   }
+  ],
+  "spare_unit": null,
+  "reload_note": "Call-in cooldown",
+  "uncertain": [
+   {
+    "columns": [
+     "shot",
+     "durshot",
+     "sus"
+    ],
+    "why": "The radiation left behind is not counted."
+   }
+  ]
+ },
+ {
+  "name": "B-100 Portable Hellbomb",
+  "category": "Support",
+  "type": "Stratagem",
+  "capacity": 1,
+  "reload_s": 300,
+  "spare": 0,
+  "modes": [
+   {
+    "mode": "standard",
+    "rpm": null,
+    "capacity": 1.0,
+    "per_shot": 10000,
+    "per_shot_durable": 10000,
+    "parts": [
+     {
+      "part": "explosion",
+      "damage": 10000,
+      "durable": 10000,
+      "ap": 10,
+      "demolition": 60
+     }
+    ],
+    "dps": null,
+    "durable_dps": null,
+    "sustained_dps": 33.3,
+    "damage_per_magazine": 10000.0
+   }
+  ],
+  "backpack": true,
+  "spare_unit": null,
+  "reload_note": "Call-in cooldown"
  }
 ]
