@@ -23,6 +23,8 @@ section { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .filters label { color: var(--dim); }
 input, select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 5px 8px; margin-left: 4px; }
 input[type=search] { width: 220px; }
+input[type=number] { width: 72px; }
+.target { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
 #count { color: var(--dim); margin-left: auto; }
 main { flex: 1; overflow: auto; border-top: 1px solid var(--line); background: var(--panel); }
 table { border-collapse: separate; border-spacing: 0; width: 100%; font-variant-numeric: tabular-nums; }
@@ -62,9 +64,13 @@ footer a { color: inherit; }
     <label title="Shows weapons where at least one part of the attack reaches this armor penetration">Armor penetration
       <select id="ap"><option value="">Any</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option><option value="5">5 or more</option><option value="6">6 or more</option><option value="7">7 or more</option></select></label>
     <label title="Untick to hide stratagems that come with a backpack"><input type="checkbox" id="bp" checked> Backpack</label>
+    <span id="count" role="status"></span>
+    <div class="target">
     <label title="Damage is full if AP is above the armor value, 65% if equal, none if below. Weapons that do no damage are hidden.">Target armor
       <select id="armor"><option value="">Ignore (full damage)</option></select></label>
-    <span id="count" role="status"></span>
+    <label title="How durable the body part is. Each hit does a blend: 0% is all normal damage, 100% all durable damage.">Target durable %
+      <input type="number" id="durable" min="0" max="100" step="1" placeholder="0"></label>
+    </div>
   </div>
 <main><table id="t"><thead><tr></tr></thead><tbody></tbody></table><div id="msg">Loading…</div></main>
 </section>
@@ -79,10 +85,8 @@ const COLS = [
   ["cat", "Slot", r => r.w.category],
   ["type", "Type", r => r.w.type],
   ["ap", "AP", r => r.aps[0], "Armor penetration of each part, in the order they hit; sorts by the highest"],
-  ["shot", "Damage", r => r.m.per_shot, "Damage per trigger pull: all pellets, plus explosion"],
-  ["durshot", "Durable damage", r => r.m.per_shot_durable, "Damage per trigger pull against durable body parts"],
+  ["shot", "Damage", r => r.m.per_shot, "Damage per trigger pull against the chosen target: all pellets, plus explosion"],
   ["sus", "Sustained", r => r.m.sustained_dps, "DPS including reload time"],
-  ["sdur", "Sustained durable", r => r.m.sustained_durable_dps, "Durable DPS including reload time"],
   ["rpm", "RPM", r => r.m.rpm],
   ["cap", "Capacity", r => r.w.endless ? Infinity : r.m.capacity, "Rounds, or shots / seconds until overheating"],
   ["rel", "Reload", r => reloadOf(r.w, r.m), "Seconds"],
@@ -93,7 +97,7 @@ const spareOf = (w, m) => m && "spare" in m ? m.spare : w.spare; // underbarrels
 const TEXT = new Set(["name", "cat", "type"]);
 const ARMOR = ["Unarmored", "Very light", "Light", "Medium", "Heavy", "Tank I", "Tank II", "Tank III", "Tank IV", "Tank V", "Tank VI"];
 const $ = id => document.getElementById(id);
-const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", bp: "", sort: "sus", dir: "desc" }, Object.fromEntries(new URLSearchParams(location.search)));
+const state = Object.assign({ q: "", cat: "", type: "", ap: "", armor: "", durable: "", bp: "", sort: "sus", dir: "desc" }, Object.fromEntries(new URLSearchParams(location.search)));
 if (!COLS.some(c => c[0] === state.sort)) state.sort = "sus";
 let rows = [];
 
@@ -115,27 +119,30 @@ const total = (parts, key, armor) => parts.some(p => p[key] == null) ? null
   : parts.reduce((n, p) => n + p[key] * through(p.ap, armor), 0);
 const round1 = v => Number.isFinite(v) ? Math.round(v * 10) / 10 : null; // missing inputs stay blank
 
-// The mode's figures against the chosen armor, or null if it cannot hurt it.
-function against(w, m, armor) {
-  const dmg = total(m.parts, "damage", armor), dur = total(m.parts, "durable", armor);
+// Each part's damage against a body part this durable: a blend of its normal and durable figures.
+const blend = (parts, share) => parts.map(p => ({ ...p, damage: share ? p.durable == null ? null : p.damage * (1 - share) + p.durable * share : p.damage }));
+
+// The mode's figures against the chosen target, or null if it cannot hurt its armor.
+function against(w, m, armor, durable) {
+  const parts = blend(m.parts, durable), dmg = total(parts, "damage", armor);
   if (armor !== "" && !dmg) return null;
-  const share = m.per_shot ? dmg / m.per_shot : 0; // share of the unarmored per-shot damage
-  const out = { ...m, per_shot: round1(dmg), per_shot_durable: round1(dur ?? NaN), dps: round1(m.dps * share), durable_dps: round1(m.dps == null || dur == null ? NaN : m.dps * dur / m.per_shot) };
+  const share = m.per_shot ? dmg / m.per_shot : 0; // share of the plain per-shot damage
+  const out = { ...m, parts, per_shot: round1(dmg ?? NaN), dps: round1(dmg == null ? NaN : m.dps * share) };
   if (m.sustained_dps != null) {
     // Seconds per magazine, recovered from the unrounded inputs.
     const endless = w.endless, mix = m.magazine;
-    const sum = key => mix ? mix.reduce((n, t) => n + t.rounds * total(t.parts, key, armor), 0) : total(m.parts, key, armor) * m.capacity;
+    const sum = () => mix ? mix.reduce((n, t) => n + t.rounds * total(blend(t.parts, durable), "damage", armor), 0) : dmg * m.capacity;
     const seconds = endless ? null : (m.rpm ? m.capacity * 60 / m.rpm : 0) + reloadOf(w, m);
-    out.damage_per_magazine = endless ? (m.damage_per_magazine == null ? undefined : round1(m.damage_per_magazine * share)) : round1(sum("damage"));
-    out.sustained_dps = endless ? out.dps : round1(sum("damage") / seconds);
-    out.sustained_durable_dps = dur == null ? null : endless ? out.durable_dps : round1(sum("durable") / seconds);
+    out.damage_per_magazine = endless ? (m.damage_per_magazine == null ? undefined : round1(m.damage_per_magazine * share)) : round1(sum());
+    out.sustained_dps = dmg == null ? null : endless ? out.dps : round1(sum() / seconds);
   }
   return out;
 }
 
 // Why a figure in this column is doubtful, if it is.
 function doubts(r, key) {
-  const out = (r.w.uncertain || []).filter(u => u.columns.includes(key) && (!u.mode || u.mode === r.m.mode)).map(u => u.why);
+  const keys = { shot: ["shot", "durshot"], sus: ["sus", "sdur"] }[key] || [key]; // notes on either damage figure
+  const out = (r.w.uncertain || []).filter(u => keys.some(k => u.columns.includes(k)) && (!u.mode || u.mode === r.m.mode)).map(u => u.why);
   return out;
 }
 
@@ -144,9 +151,8 @@ function breakdown(r, key) {
   const parts = r.m.parts || [];
   if (key === "ap") return new Set(landing(r).map(p => p.ap)).size > 1 ? landing(r).map(p => `${p.part} ${p.ap}`).join(", ") : "";
   if (key === "rel") return "reload_s" in r.m ? "" : r.w.reload_note || "";
-  const field = { shot: "damage", durshot: "durable" }[key];
-  if (!field) return "";
-  const got = parts.map(p => ({ name: p.part, n: p.count || 1, v: (p[field] || 0) * through(p.ap, state.armor) })).filter(x => x.v > 0);
+  if (key !== "shot") return "";
+  const got = parts.map(p => ({ name: p.part, n: p.count || 1, v: (p.damage || 0) * through(p.ap, state.armor) })).filter(x => x.v > 0);
   const amount = x => x.n > 1 ? `${x.n} × ${fmt(round1(x.v / x.n))}` : fmt(round1(x.v));
   if (got.length === 1) return got[0].n > 1 ? amount(got[0]) : "";
   return got.map(x => `${x.name === "shrapnel" && x.n === 1 ? "1 " : ""}${x.name} ${amount(x)}`).join(", ");
@@ -214,7 +220,7 @@ function render() {
   const col = COLS.find(c => c[0] === state.sort), sign = state.dir === "asc" ? 1 : -1, words = state.q.split(/\s+/).map(plain).filter(Boolean);
   const shown = rows.filter(r => words.every(x => r.text.includes(x)) && (!state.cat || r.w.category === state.cat)
     && (!state.type || r.w.type === state.type) && (state.bp !== "no" || !r.w.backpack) && (!state.ap || r.aps[0] >= +state.ap))
-    .flatMap(r => { const m = against(r.w, r.m, state.armor); return m ? [{ ...r, m }] : []; });
+    .flatMap(r => { const m = against(r.w, r.m, state.armor, Math.min(100, Math.max(0, Math.round(+state.durable || 0))) / 100); return m ? [{ ...r, m }] : []; });
   shown.sort((a, b) => {
     const x = col[2](a), y = col[2](b);
     if (x == null || y == null) return (x == null) - (y == null); // blanks always last
@@ -255,7 +261,7 @@ function start(weapons) {
     head.append(th);
   }
   ARMOR.forEach((label, i) => $("armor").append(new Option(`${i} - ${label}`, i)));
-  for (const id of ["q", "cat", "type", "ap", "armor"]) {
+  for (const id of ["q", "cat", "type", "ap", "armor", "durable"]) {
     $(id).value = state[id];
     $(id).oninput = () => { state[id] = $(id).value; render(); };
   }
