@@ -214,11 +214,12 @@ function against_part(w, m, part, body) {
   let secs = short || (gaps > 0 && !m.rpm) || (reloads > 0 && reload == null) ? null
     : (m.charge_s || 0) + (gaps > 0 ? gaps * 60 / m.rpm : 0) + Math.max(0, reloads) * (reload || 0);
   if (secs != null) secs = Math.round(secs * 100) / 100;
+  const timing = secs == null ? [] : [...(gaps > 0 || m.charge_s ? ["rpm"] : []), ...(reloads > 0 ? ["rel"] : [])]; // what the time was worked out from
   const used = shots >= m.capacity ? extraParts : [];
   const lands = [...m.parts, ...used.map(p => ({ ...p, part: `overheat ${p.part}` }))].filter(p => !explodes(p) ? through(p.ap, String(part.av))
     : (part.exdr < 1 && through(p.ap, String(part.av))) || (!isBody && part.exdr === 1 && through(p.ap, String(body.av))));
   const onOverheat = used.length ? extra.toPart || extra.redirected : 0;
-  return { ...m, parts: lands, overheat: null, per_shot: round1(toPart), shots, secs, kills, short, direct, blast, redirected, onOverheat };
+  return { ...m, parts: lands, overheat: null, per_shot: round1(toPart), shots, secs, timing, kills, short, direct, blast, redirected, onOverheat };
 }
 
 // The part that kills soonest: by time, then shots, then the body as the easiest to hit. Parts under armor are left out.
@@ -237,7 +238,7 @@ function fastest(w, m, enemy) {
 
 // Why a figure in this column is doubtful, if it is.
 function doubts(r, key) {
-  const keys = { shot: ["shot", "durshot"], sus: ["sus", "sdur"], shots: [], secs: ["rpm", "rel"] }[key] || [key]; // notes on either damage figure
+  const keys = { shot: ["shot", "durshot"], sus: ["sus", "sdur"], shots: [], secs: r.m.timing || [] }[key] || [key]; // notes on either damage figure
   const out = (r.w.uncertain || []).filter(u => keys.some(k => u.columns.includes(k)) && (!u.mode || u.mode === r.m.mode)).map(u => u.why);
   if (key === "fatal" && !r.m.kills && target.part.fatal === "both") out.push("Fatal if both are destroyed");
   return out;
