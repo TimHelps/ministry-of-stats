@@ -5127,8 +5127,8 @@
     "mode": "artillery",
     "rpm": 500,
     "capacity": 1,
-    "per_shot": 6220,
-    "per_shot_durable": 6202,
+    "per_shot": 1420,
+    "per_shot_durable": 1402,
     "parts": [
      {
       "part": "direct",
@@ -5145,26 +5145,24 @@
       "demolition": 30
      },
      {
-      "part": "missiles",
-      "damage": 1400,
-      "durable": 1400,
+      "part": "missile",
+      "damage": 200,
+      "durable": 200,
       "ap": 6,
-      "count": 7,
       "demolition": 30
      },
      {
-      "part": "explosions",
-      "damage": 4200,
-      "durable": 4200,
+      "part": "missile explosion",
+      "damage": 600,
+      "durable": 600,
       "ap": 3,
-      "count": 7,
       "demolition": 30
      }
     ],
-    "dps": 51833.3,
-    "durable_dps": 51683.3,
-    "sustained_dps": 1376.1,
-    "damage_per_magazine": 6220
+    "dps": 11833.3,
+    "durable_dps": 11683.3,
+    "sustained_dps": 314.2,
+    "damage_per_magazine": 1420
    }
   ],
   "backpack": true,
@@ -5178,7 +5176,7 @@
      "sdur",
      "mag"
     ],
-    "why": "Assumes all 7 released missiles hit the same target.",
+    "why": "Counts one of the 7 released missiles hitting, with its explosion.",
     "mode": "artillery"
    },
    {
